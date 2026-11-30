@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Papers · Research · Common Prefix</title>
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="preload" href="/fonts/allo-var-v2.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/seal-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/seal-16.png" />
+    <link rel="apple-touch-icon" href="/icons/seal-180.png" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+      <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.*"}}]},"eagerness":"moderate"}]}</script>
+    <script type="module" crossorigin src="/assets/main-BFsn6PqG.js"></script>
+    <script type="module" crossorigin src="/assets/page-icon-C-BZmTS-.js"></script>
+    <script type="module" crossorigin src="/assets/sheet-DCfVKTIG.js"></script>
+    <script type="module" crossorigin src="/assets/library-DKR9Ex9n.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-C7QXRPfy.css">
+    <link rel="stylesheet" crossorigin href="/assets/cp-CKeQ6IrE.css">
+    <link rel="stylesheet" crossorigin href="/assets/story-D7CBB1cr.css">
+    <link rel="stylesheet" crossorigin href="/assets/library-LWa2r2j8.css">
+      <meta name="description" content="Common Prefix is a team of scientists and engineers researching and implementing blockchain protocols." />
+    <link rel="canonical" href="https://www.commonprefix.com/research/papers" />
+    <meta property="og:url" content="https://www.commonprefix.com/research/papers" />
+    <meta property="og:title" content="Papers · Research · Common Prefix" />
+    <meta property="og:description" content="Common Prefix is a team of scientists and engineers researching and implementing blockchain protocols." />
+    <meta property="og:image" content="https://commonprefix.com/static/meta.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Papers · Research · Common Prefix" />
+    <meta name="twitter:description" content="Common Prefix is a team of scientists and engineers researching and implementing blockchain protocols." />
+    <meta name="twitter:image" content="https://commonprefix.com/static/meta.png" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVFWK2DDQF"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag(){ dataLayer.push(arguments); } gtag("js", new Date()); gtag("config", "G-ZVFWK2DDQF");</script>
+  </head>
+  <body class="cp story lib-page lib-research">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="nav-shell">
+      <header class="nav" data-squircle="22" data-squircle-glass="nav" data-squircle-shadow>
+        <a class="nav-brand" href="/" aria-label="Common Prefix, home">
+          <span class="cp-cut cp-nav-logo"><img src="/cp-wordmark.svg" alt="Common Prefix" width="120" height="17" /></span>
+        </a>
+        <nav class="nav-links" aria-label="Sections">
+          <a class="nav-coder" href="/coder">Coder</a>
+          <a href="/team">Team</a>
+          <a href="/research" aria-current="page">Research</a>
+          <a href="/blog">Blog</a>
+          <a href="/podcast">Podcast</a>
+        </nav>
+      </header>
+    </div>
+
+    <main id="main">
+      <header class="wrap lib-head res-area-head">
+        <a class="res-back" href="/research"><span aria-hidden="true">←</span> All research</a>
+        <h1 class="h2 lib-title">All papers</h1>
+        <div class="lib-tools" data-reveal>
+          <label class="lib-search"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8.6" cy="8.6" r="5.6"/><path d="m13 13 4 4"/></svg><input type="search" placeholder="Search titles, authors, venues" aria-label="Search the papers" /></label>
+          <div class="lib-filters"><label class="lib-select" data-f="topic"><span class="lib-select-k">Topic</span><select data-f="topic" aria-label="Topic"><option value="">Any</option><option value="payment-channels">payment channels (22)</option><option value="universal-composability">universal composability (22)</option><option value="interoperability">interoperability (19)</option><option value="privacy">privacy (19)</option><option value="bitcoin">bitcoin (17)</option><option value="consensus">consensus (16)</option><option value="mpc">mpc (13)</option><option value="proof-of-work">proof of work (12)</option><option value="zero-knowledge">zero knowledge (12)</option><option value="light-clients">light clients (10)</option><option value="proof-of-stake">proof of stake (10)</option><option value="fairness">fairness (9)</option><option value="signatures">signatures (9)</option><option value="oblivious-transfer">oblivious transfer (8)</option><option value="decentralization">decentralization (7)</option><option value="defi">defi (6)</option><option value="pvss">pvss (6)</option><option value="timelock">timelock (6)</option><option value="commitments">commitments (5)</option><option value="smart-contracts">smart contracts (5)</option><option value="lightning-network">lightning network (4)</option><option value="randomness">randomness (4)</option><option value="voting">voting (4)</option><option value="front-running">front running (3)</option><option value="verifiable-delay-functions">verifiable delay functions (3)</option><option value="witness-encryption">witness encryption (3)</option><option value="yoso">yoso (3)</option><option value="homomorphism">homomorphism (2)</option><option value="mev">mev (2)</option><option value="sharding">sharding (2)</option><option value="wallets">wallets (2)</option><option value="liquid-staking">liquid staking (1)</option></select><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3"/></svg></label><label class="lib-select" data-f="venue"><span class="lib-select-k">Venue</span><select data-f="venue" aria-label="Venue"><option value="">Any</option><optgroup label="Preprints"><option value="arXiv">arXiv (18)</option><option value="ePrint">ePrint (16)</option></optgroup><optgroup label="Conferences and journals"><option value="FC">FC (25)</option><option value="AFT">AFT (9)</option><option value="ASIACRYPT">ASIACRYPT (6)</option><option value="ACNS">ACNS (5)</option><option value="ESORICS">ESORICS (5)</option><option value="EUROCRYPT">EUROCRYPT (5)</option><option value="PKC">PKC (5)</option><option value="CCS">CCS (4)</option><option value="CRYPTO">CRYPTO (4)</option><option value="CSF">CSF (3)</option><option value="PROVSEC">PROVSEC (3)</option><option value="USENIX">USENIX (3)</option><option value="CANS">CANS (2)</option><option value="DPMCBT">DPMCBT (2)</option><option value="FCWTS">FCWTS (2)</option><option value="ICBC">ICBC (2)</option><option value="ICITS">ICITS (2)</option><option value="ICOFCS">ICOFCS (2)</option><option value="MARBLE">MARBLE (2)</option><option value="SBSEG">SBSEG (2)</option><option value="SIGSAC">SIGSAC (2)</option><option value="SIROCCO">SIROCCO (2)</option><option value="TOKENOMICS">TOKENOMICS (2)</option><option value="AAAI">AAAI (1)</option><option value="ABEAT">ABEAT (1)</option><option value="ACISP">ACISP (1)</option><option value="ALGORITHMICA">ALGORITHMICA (1)</option><option value="AUCS">AUCS (1)</option><option value="CRYBLOCK">CRYBLOCK (1)</option><option value="CTRSA">CTRSA (1)</option><option value="DC">DC (1)</option><option value="DEC">DEC (1)</option><option value="DISC">DISC (1)</option><option value="FOSAD">FOSAD (1)</option><option value="ICDCS">ICDCS (1)</option><option value="IEICET">IEICET (1)</option><option value="IJCSE">IJCSE (1)</option><option value="IJCSIT">IJCSIT (1)</option><option value="ISAAC">ISAAC (1)</option><option value="ISTT">ISTT (1)</option><option value="ITASEC">ITASEC (1)</option><option value="IWT">IWT (1)</option><option value="LADC">LADC (1)</option><option value="MIDDLEWARE">MIDDLEWARE (1)</option><option value="Revista Telecommun">Revista Telecommun (1)</option><option value="S&amp;P">S&amp;P (1)</option><option value="SCN">SCN (1)</option><option value="TIFS">TIFS (1)</option></optgroup></select><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3"/></svg></label><label class="lib-select" data-f="author"><span class="lib-select-k">Author</span><select data-f="author" aria-label="Author"><option value="">Anyone</option><option value="orestis">Orestis Alpos (9)</option><option value="dominik">Dominik Apel (1)</option><option value="lukas">Lukas Aumayr (10)</option><option value="zeta">Zeta Avarikioti (41)</option><option value="pyrros">Pyrros Chaidos (11)</option><option value="bernardo">Bernardo David (60)</option><option value="nikolas">Nikolaos Kamarinakis (2)</option><option value="dimitris">Dimitris Karakostas (10)</option><option value="orfeas">Orfeas Stefanos Thyfronitis Litos (9)</option><option value="jakov">Jakov Mitrovski (2)</option><option value="themis">Themis Papameletiou (1)</option><option value="ristic">Nikola Ristić (1)</option><option value="giulia">Giulia Scaffino (4)</option><option value="odysseas">Odysseas Sofikitis (1)</option><option value="apostolos">Apostolos Tzinas (4)</option><option value="dionysis">Dionysis Zindros (30)</option></select><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3"/></svg></label><span class="lib-range"><label class="lib-select" data-f="from"><span class="lib-select-k">From</span><select data-f="from" aria-label="From"><option value="">Any</option><option value="2010">2010</option><option value="2011">2011</option><option value="2012">2012</option><option value="2013">2013</option><option value="2014">2014</option><option value="2015">2015</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2020">2020</option><option value="2021">2021</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2025">2025</option><option value="2026">2026</option></select><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3"/></svg></label><span class="lib-dash" aria-hidden="true">–</span><label class="lib-select" data-f="to"><span class="lib-select-k">To</span><select data-f="to" aria-label="To"><option value="">Any</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option><option value="2017">2017</option><option value="2016">2016</option><option value="2015">2015</option><option value="2014">2014</option><option value="2013">2013</option><option value="2012">2012</option><option value="2011">2011</option><option value="2010">2010</option></select><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3"/></svg></label></span><label class="lib-select" data-f="sort"><span class="lib-select-k">Sort</span><select data-f="sort" aria-label="Sort"><option value="new">Newest</option><option value="old">Oldest</option></select><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3"/></svg></label></div>
+          <p class="lib-status" aria-live="polite"><span class="lib-total"><span class="lib-count">158</span> <span class="lib-noun">papers</span></span><span class="lib-chips"></span><button type="button" class="lib-clear lib-clear-all" hidden>Clear all</button></p>
+        </div>
+      </header>
+      <section class="wrap lib-year" data-year="2026">
+        <h2 class="lib-y">2026</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="revisiting-linkable-ring-signatures-with-logarithmic-verific" data-year="2026" data-tags="signatures privacy" data-venue="PKC" data-team="pyrros" data-search="revisiting linkable ring signatures with logarithmic verification complexity pkc danai balla pyrros chaidos signatures privacy">
+            <p class="lib-meta"><span class="lib-venue">PKC 2026</span><button type="button" class="lib-tag" data-tag="signatures">signatures</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button></p>
+            <h3 class="lib-name"><a href="https://doi.org/10.1007/978-3-032-26737-5_17" target="_blank" rel="noopener">Revisiting Linkable Ring Signatures with Logarithmic Verification Complexity</a></h3>
+            <p class="lib-who"><span class="who">Danai Balla</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="pyrros">Pyrros Chaidos</button></p>
+          </li>
+          <li class="lib-row" id="stakenote" data-year="2026" data-tags="proof-of-stake privacy" data-venue="AFT" data-team="bernardo dimitris" data-search="stakenote: a proof-of-stake protocol for cryptonote payments aft bernardo david dimitris karakostas proof-of-stake privacy">
+            <p class="lib-meta"><span class="lib-venue">AFT 2026</span><button type="button" class="lib-tag" data-tag="proof-of-stake">proof-of-stake</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button><span class="lib-partner">Partner project · Zano</span></p>
+            <h3 class="lib-name"><a href="https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.8/LIPIcs.AFT.2026.8.pdf" target="_blank" rel="noopener">StakeNote: A Proof-of-Stake Protocol for CryptoNote Payments</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dimitris">Dimitris Karakostas</button></p>
+          </li>
+          <li class="lib-row" id="optimal-reward-allocation-via-proportional-splitting" data-year="2026" data-tags="fairness proof-of-work" data-venue="AFT" data-team="lukas zeta dimitris" data-search="optimal reward allocation via proportional splitting aft lukas aumayr zeta avarikioti dimitris karakostas karl kreder shreekara shastry fairness proof-of-work">
+            <p class="lib-meta"><span class="lib-venue">AFT 2026</span><button type="button" class="lib-tag" data-tag="fairness">fairness</button><button type="button" class="lib-tag" data-tag="proof-of-work">proof-of-work</button><span class="lib-partner">Partner project · Quai Network</span></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2503.10185" target="_blank" rel="noopener">Optimal Reward Allocation via Proportional Splitting</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="lukas">Lukas Aumayr</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dimitris">Dimitris Karakostas</button><span class="sep">, </span><span class="who">Karl Kreder</span><span class="sep">, </span><span class="who">Shreekara Shastry</span></p>
+          </li>
+          <li class="lib-row" id="a-composable-game-theoretic-framework-for-blockchains" data-year="2026" data-tags="universal-composability fairness" data-venue="CSF" data-team="zeta" data-search="a composable game-theoretic framework for blockchains csf zeta avarikioti georg fuchsbauer pim keer matteo maffei fabian regen universal-composability fairness">
+            <p class="lib-meta"><span class="lib-venue">CSF 2026</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="fairness">fairness</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2504.18214.pdf" target="_blank" rel="noopener">A Composable Game-Theoretic Framework for Blockchains</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Georg Fuchsbauer</span><span class="sep">, </span><span class="who">Pim Keer</span><span class="sep">, </span><span class="who">Matteo Maffei</span><span class="sep">, </span><span class="who">Fabian Regen</span></p>
+          </li>
+          <li class="lib-row" id="elmo" data-year="2026" data-tags="payment-channels bitcoin" data-venue="ICBC" data-team="orfeas" data-search="elmo: recursive virtual payment channels for bitcoin icbc aggelos kiayias michael schaller orfeas stefanos thyfronitis litos payment-channels bitcoin">
+            <p class="lib-meta"><span class="lib-venue">ICBC 2026</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button></p>
+            <h3 class="lib-name"><a href="https://doi.org/10.1109/ICBC67748.2026.11575498" target="_blank" rel="noopener">Elmo: Recursive Virtual Payment Channels for Bitcoin</a></h3>
+            <p class="lib-who"><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">Michael Schaller</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="orfeas">Orfeas Stefanos Thyfronitis Litos</button></p>
+          </li>
+          <li class="lib-row" id="bridging-bitcoin-to-second-layers-via-bitvm2" data-year="2026" data-tags="zero-knowledge interoperability bitcoin" data-venue="USENIX" data-team="lukas zeta orfeas" data-search="bridging bitcoin to second layers via bitvm2 usenix robin linus lukas aumayr zeta avarikioti matteo maffei andrea pelosi orfeas stefanos thyfronitis litos christos stefo david tse alexei zamyatin zero-knowledge interoperability bitcoin">
+            <p class="lib-meta"><span class="lib-venue">USENIX 2026</span><button type="button" class="lib-tag" data-tag="zero-knowledge">zero-knowledge</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button><span class="lib-award">★ Bitcoin Research Prize 2025</span></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2025/1158.pdf" target="_blank" rel="noopener">Bridging Bitcoin to Second Layers via BitVM2</a></h3>
+            <p class="lib-who"><span class="who">Robin Linus</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="lukas">Lukas Aumayr</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Matteo Maffei</span><span class="sep">, </span><span class="who">Andrea Pelosi</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="orfeas">Orfeas Stefanos Thyfronitis Litos</button><span class="sep">, </span><span class="who">Christos Stefo</span><span class="sep">, </span><span class="who">David Tse</span><span class="sep">, </span><span class="who">Alexei Zamyatin</span></p>
+          </li>
+          <li class="lib-row" id="gatling" data-year="2026" data-tags="consensus" data-venue="arXiv" data-team="giulia" data-search="gatling: rapid-fire consensus from parallel composition arxiv giulia scaffino max resnick joachim neu consensus">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2026</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2606.18220.pdf" target="_blank" rel="noopener">Gatling: Rapid-Fire Consensus from Parallel Composition</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="giulia">Giulia Scaffino</button><span class="sep">, </span><span class="who">Max Resnick</span><span class="sep">, </span><span class="who">Joachim Neu</span></p>
+          </li>
+          <li class="lib-row" id="monotone-erasure-codes" data-year="2026" data-tags="consensus" data-venue="arXiv" data-team="orestis" data-search="monotone erasure codes arxiv vivien bammert annalisa cimatti orestis alpos giuliano losa christian cachin consensus">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2026</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2605.22426.pdf" target="_blank" rel="noopener">Monotone Erasure Codes</a></h3>
+            <p class="lib-who"><span class="who">Vivien Bammert</span><span class="sep">, </span><span class="who">Annalisa Cimatti</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="orestis">Orestis Alpos</button><span class="sep">, </span><span class="who">Giuliano Losa</span><span class="sep">, </span><span class="who">Christian Cachin</span></p>
+          </li>
+          <li class="lib-row" id="wonderboom" data-year="2026" data-tags="consensus decentralization" data-venue="arXiv" data-team="zeta" data-search="wonderboom: efficient, and censorship-resilient signature aggregation for million scale consensus arxiv zeta avarikioti ray neiheiser krzysztof pietrzak michelle x. yeo consensus decentralization">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2026</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button><button type="button" class="lib-tag" data-tag="decentralization">decentralization</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2602.06655.pdf" target="_blank" rel="noopener">Wonderboom: Efficient, and Censorship-Resilient Signature Aggregation for Million Scale Consensus</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Ray Neiheiser</span><span class="sep">, </span><span class="who">Krzysztof Pietrzak</span><span class="sep">, </span><span class="who">Michelle X. Yeo</span></p>
+          </li>
+          <li class="lib-row" id="ark" data-year="2026" data-tags="bitcoin" data-venue="CCS" data-team="zeta" data-search="ark: offchain transaction batching in bitcoin ccs pim keer ioannis alexopoulos matteo maffei marco argentieri andrew camilleri zeta avarikioti bitcoin">
+            <p class="lib-meta"><span class="lib-venue">CCS 2026</span><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2605.20952.pdf" target="_blank" rel="noopener">Ark: Offchain Transaction Batching in Bitcoin</a></h3>
+            <p class="lib-who"><span class="who">Pim Keer</span><span class="sep">, </span><span class="who">Ioannis Alexopoulos</span><span class="sep">, </span><span class="who">Matteo Maffei</span><span class="sep">, </span><span class="who">Marco Argentieri</span><span class="sep">, </span><span class="who">Andrew Camilleri</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button></p>
+          </li>
+          <li class="lib-row" id="slow-and-steady" data-year="2026" data-tags="mev verifiable-delay-functions" data-venue="arXiv" data-team="zeta dimitris" data-search="slow and steady: preventing mev with verifiable delays arxiv zeta avarikioti dimitris karakostas karl kreder shreekara shastry mev verifiable-delay-functions">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2026</span><button type="button" class="lib-tag" data-tag="mev">mev</button><button type="button" class="lib-tag" data-tag="verifiable-delay-functions">verifiable-delay-functions</button><span class="lib-partner">Partner project · Quai Network</span></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2608.13271.pdf" target="_blank" rel="noopener">Slow and Steady: Preventing MEV with Verifiable Delays</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dimitris">Dimitris Karakostas</button><span class="sep">, </span><span class="who">Karl Kreder</span><span class="sep">, </span><span class="who">Shreekara Shastry</span></p>
+          </li>
+          <li class="lib-row" id="bitvm3" data-year="2026" data-tags="interoperability bitcoin" data-venue="ePrint" data-team="lukas zeta" data-search="bitvm3: efficient bitcoin bridges via garbled circuits eprint robin linus ioannis alexopoulos lukas aumayr zeta avarikioti matteo maffei david tse interoperability bitcoin">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2026</span><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2026/933.pdf" target="_blank" rel="noopener">BitVM3: Efficient Bitcoin Bridges via Garbled Circuits</a></h3>
+            <p class="lib-who"><span class="who">Robin Linus</span><span class="sep">, </span><span class="who">Ioannis Alexopoulos</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="lukas">Lukas Aumayr</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Matteo Maffei</span><span class="sep">, </span><span class="who">David Tse</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2025">
+        <h2 class="lib-y">2025</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="a-formally-verified-lightning-network" data-year="2025" data-tags="lightning-network bitcoin" data-venue="FC" data-team="orfeas" data-search="a formally verified lightning network fc grzegorz fabiański rafał stefański orfeas stefanos thyfronitis litos lightning-network bitcoin">
+            <p class="lib-meta"><span class="lib-venue">FC 2025</span><button type="button" class="lib-tag" data-tag="lightning-network">lightning-network</button><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2503.07200" target="_blank" rel="noopener">A Formally Verified Lightning Network</a></h3>
+            <p class="lib-who"><span class="who">Grzegorz Fabiański</span><span class="sep">, </span><span class="who">Rafał Stefański</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="orfeas">Orfeas Stefanos Thyfronitis Litos</button></p>
+          </li>
+          <li class="lib-row" id="consensus-under-adversary-majority-done-right" data-year="2025" data-tags="consensus interoperability" data-venue="FC" data-team="dionysis" data-search="consensus under adversary majority done right fc srivatsan sridhar ertem nusret tas joachim neu dionysis zindros david tse consensus interoperability">
+            <p class="lib-meta"><span class="lib-venue">FC 2025</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2411.01689" target="_blank" rel="noopener">Consensus Under Adversary Majority Done Right</a></h3>
+            <p class="lib-who"><span class="who">Srivatsan Sridhar</span><span class="sep">, </span><span class="who">Ertem Nusret Tas</span><span class="sep">, </span><span class="who">Joachim Neu</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button><span class="sep">, </span><span class="who">David Tse</span></p>
+          </li>
+          <li class="lib-row" id="x-transfer" data-year="2025" data-tags="interoperability payment-channels" data-venue="FC" data-team="lukas zeta" data-search="x-transfer: enabling and optimizing cross-pcn transactions fc lukas aumayr zeta avarikioti iosif salem stefan schmid michelle yeo interoperability payment-channels">
+            <p class="lib-meta"><span class="lib-venue">FC 2025</span><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2025/272.pdf" target="_blank" rel="noopener">X-Transfer: Enabling and optimizing cross-PCN transactions</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="lukas">Lukas Aumayr</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Iosif Salem</span><span class="sep">, </span><span class="who">Stefan Schmid</span><span class="sep">, </span><span class="who">Michelle Yeo</span></p>
+          </li>
+          <li class="lib-row" id="thunderdome" data-year="2025" data-tags="payment-channels timelock" data-venue="USENIX" data-team="zeta" data-search="thunderdome: timelock-free rationally-secure virtual channels usenix zeta avarikioti yuheng wang yuyi wang payment-channels timelock">
+            <p class="lib-meta"><span class="lib-venue">USENIX 2025</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button><button type="button" class="lib-tag" data-tag="timelock">timelock</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2501.14418.pdf" target="_blank" rel="noopener">Thunderdome: Timelock-Free Rationally-Secure Virtual Channels</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Yuheng Wang</span><span class="sep">, </span><span class="who">Yuyi Wang</span></p>
+          </li>
+          <li class="lib-row" id="thetacrypt" data-year="2025" data-tags="mpc signatures" data-venue="LADC" data-team="orestis" data-search="thetacrypt: a distributed service for threshold cryptography ladc mariarosaria barbaraci michael senn nicolas schmid orestis alpos christian cachin mpc signatures">
+            <p class="lib-meta"><span class="lib-venue">LADC 2025</span><button type="button" class="lib-tag" data-tag="mpc">mpc</button><button type="button" class="lib-tag" data-tag="signatures">signatures</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2502.03247.pdf" target="_blank" rel="noopener">Thetacrypt: A Distributed Service for Threshold Cryptography</a></h3>
+            <p class="lib-who"><span class="who">Mariarosaria Barbaraci</span><span class="sep">, </span><span class="who">Michael Senn</span><span class="sep">, </span><span class="who">Nicolas Schmid</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="orestis">Orestis Alpos</button><span class="sep">, </span><span class="who">Christian Cachin</span></p>
+          </li>
+          <li class="lib-row" id="pod" data-year="2025" data-tags="consensus decentralization" data-venue="DISC" data-team="orestis bernardo jakov odysseas dionysis" data-search="pod: an optimal-latency, censorship-free, and accountable generalized consensus layer disc orestis alpos bernardo david jakov mitrovski odysseas sofikitis dionysis zindros consensus decentralization">
+            <p class="lib-meta"><span class="lib-venue">DISC 2025</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button><button type="button" class="lib-tag" data-tag="decentralization">decentralization</button><span class="lib-award">★ Best Student Paper Award, DISC 2025</span><span class="lib-partner">Partner project · pod</span></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2501.14931" target="_blank" rel="noopener">Pod: An Optimal-Latency, Censorship-Free, and Accountable Generalized Consensus Layer</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="orestis">Orestis Alpos</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="jakov">Jakov Mitrovski</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="odysseas">Odysseas Sofikitis</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="an-overview-of-the-efficiency-and-censorship-resistance-guar" data-year="2025" data-tags="consensus decentralization fairness" data-venue="arXiv" data-team="orestis bernardo nikolas dionysis" data-search="an overview of the efficiency and censorship-resistance guarantees of widely-used consensus protocols arxiv orestis alpos bernardo david nikolaos kamarinakis dionysis zindros consensus decentralization fairness">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2025</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button><button type="button" class="lib-tag" data-tag="decentralization">decentralization</button><button type="button" class="lib-tag" data-tag="fairness">fairness</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2504.03588" target="_blank" rel="noopener">An overview of the efficiency and censorship-resistance guarantees of widely-used consensus protocols</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="orestis">Orestis Alpos</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="nikolas">Nikolaos Kamarinakis</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="clementine" data-year="2025" data-tags="zero-knowledge bitcoin" data-venue="ePrint" data-team="lukas giulia orfeas" data-search="clementine: a collateral-efficient, trust-minimized, and scalable bitcoin bridge eprint ekrem bal lukas aumayr atacan i̇yidoğan giulia scaffino hakan karakuş cengiz eray aslan orfeas stefanos thyfronitis litos zero-knowledge bitcoin">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2025</span><button type="button" class="lib-tag" data-tag="zero-knowledge">zero-knowledge</button><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2025/776.pdf" target="_blank" rel="noopener">Clementine: A Collateral-Efficient, Trust-Minimized, and Scalable Bitcoin Bridge</a></h3>
+            <p class="lib-who"><span class="who">Ekrem Bal</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="lukas">Lukas Aumayr</button><span class="sep">, </span><span class="who">Atacan İyidoğan</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="giulia">Giulia Scaffino</button><span class="sep">, </span><span class="who">Hakan Karakuş</span><span class="sep">, </span><span class="who">Cengiz Eray Aslan</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="orfeas">Orfeas Stefanos Thyfronitis Litos</button></p>
+          </li>
+          <li class="lib-row" id="cardinal" data-year="2025" data-tags="bitcoin interoperability" data-venue="ePrint" data-team="lukas" data-search="cardinal: bridging bitcoin with ownership preservation eprint lukas aumayr jesus diaz dimitar jetchev aggelos kiayias bitcoin interoperability">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2025</span><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2025/2196.pdf" target="_blank" rel="noopener">Cardinal: Bridging Bitcoin with Ownership Preservation</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="lukas">Lukas Aumayr</button><span class="sep">, </span><span class="who">Jesus Diaz</span><span class="sep">, </span><span class="who">Dimitar Jetchev</span><span class="sep">, </span><span class="who">Aggelos Kiayias</span></p>
+          </li>
+          <li class="lib-row" id="cobra" data-year="2025" data-tags="consensus proof-of-stake" data-venue="arXiv" data-team="zeta" data-search="cobra: a universal strategyproof confirmation protocol for quorum-based proof-of-stake blockchains arxiv zeta avarikioti eleftherios kokoris kogias ray neiheiser christos stefo consensus proof-of-stake">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2025</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button><button type="button" class="lib-tag" data-tag="proof-of-stake">proof-of-stake</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2503.16783.pdf" target="_blank" rel="noopener">CoBRA: A Universal Strategyproof Confirmation Protocol for Quorum-based Proof-of-Stake Blockchains</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Eleftherios Kokoris Kogias</span><span class="sep">, </span><span class="who">Ray Neiheiser</span><span class="sep">, </span><span class="who">Christos Stefo</span></p>
+          </li>
+          <li class="lib-row" id="a-security-framework-for-general-blockchain-layer-2-protocol" data-year="2025" data-tags="payment-channels" data-venue="arXiv" data-team="zeta" data-search="a security framework for general blockchain layer 2 protocols arxiv zeta avarikioti matteo maffei yuheng wang payment-channels">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2025</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2504.14965.pdf" target="_blank" rel="noopener">A Security Framework for General Blockchain Layer 2 Protocols</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Matteo Maffei</span><span class="sep">, </span><span class="who">Yuheng Wang</span></p>
+          </li>
+          <li class="lib-row" id="calyx" data-year="2025" data-tags="privacy" data-venue="arXiv" data-team="dominik zeta" data-search="calyx: privacy-preserving multi-token optimistic-rollup protocol arxiv dominik apel zeta avarikioti matteo maffei yuheng wang privacy">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2025</span><button type="button" class="lib-tag" data-tag="privacy">privacy</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2510.00164.pdf" target="_blank" rel="noopener">Calyx: Privacy-Preserving Multi-Token Optimistic-Rollup Protocol</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="dominik">Dominik Apel</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Matteo Maffei</span><span class="sep">, </span><span class="who">Yuheng Wang</span></p>
+          </li>
+          <li class="lib-row" id="bitpriv" data-year="2025" data-tags="bitcoin privacy defi" data-venue="ePrint" data-team="zeta" data-search="bitpriv: a privacy-preserving protocol for defi applications on bitcoin eprint ioannis alexopoulos zeta avarikioti paul gerhart matteo maffei dominique schröder bitcoin privacy defi">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2025</span><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button><button type="button" class="lib-tag" data-tag="defi">defi</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2025/1575.pdf" target="_blank" rel="noopener">BitPriv: A Privacy-Preserving Protocol for DeFi Applications on Bitcoin</a></h3>
+            <p class="lib-who"><span class="who">Ioannis Alexopoulos</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Paul Gerhart</span><span class="sep">, </span><span class="who">Matteo Maffei</span><span class="sep">, </span><span class="who">Dominique Schröder</span></p>
+          </li>
+          <li class="lib-row" id="sok-6" data-year="2025" data-tags="decentralization" data-venue="arXiv" data-team="dimitris" data-search="sok: measuring blockchain decentralization arxiv christina ovezik dimitris karakostas mary milad aggelos kiayias daniel w. woods decentralization">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2025</span><button type="button" class="lib-tag" data-tag="decentralization">decentralization</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2501.18279" target="_blank" rel="noopener">SoK: Measuring Blockchain Decentralization</a></h3>
+            <p class="lib-who"><span class="who">Christina Ovezik</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dimitris">Dimitris Karakostas</button><span class="sep">, </span><span class="who">Mary Milad</span><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">Daniel W. Woods</span></p>
+          </li>
+          <li class="lib-row" id="formalization-and-security-analysis-of-the-bridgeless-protoc" data-year="2025" data-tags="interoperability" data-venue="arXiv" data-team="orestis dimitris" data-search="formalization and security analysis of the bridgeless protocol arxiv orestis alpos oleg fomenko dimitris karakostas oleksandr kurbatov andrey sabelnikov interoperability">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2025</span><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2506.19730" target="_blank" rel="noopener">Formalization and security analysis of the Bridgeless protocol</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="orestis">Orestis Alpos</button><span class="sep">, </span><span class="who">Oleg Fomenko</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dimitris">Dimitris Karakostas</button><span class="sep">, </span><span class="who">Oleksandr Kurbatov</span><span class="sep">, </span><span class="who">Andrey Sabelnikov</span></p>
+          </li>
+          <li class="lib-row" id="bitcoin-ipc-whitepaper" data-year="2025" data-tags="bitcoin proof-of-stake interoperability" data-venue="arXiv" data-team="orestis jakov themis ristic dionysis" data-search="bitcoin-ipc whitepaper: scaling bitcoin with a network of proof-of-stake subnets arxiv marko vukolić orestis alpos jakov mitrovski themis papameletiou nikola ristić dionysis zindros bitcoin proof-of-stake interoperability">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2025</span><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button><button type="button" class="lib-tag" data-tag="proof-of-stake">proof-of-stake</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2512.23439.pdf" target="_blank" rel="noopener">Bitcoin-IPC Whitepaper: Scaling Bitcoin with a Network of Proof-of-Stake Subnets</a></h3>
+            <p class="lib-who"><span class="who">Marko Vukolić</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="orestis">Orestis Alpos</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="jakov">Jakov Mitrovski</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="themis">Themis Papameletiou</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="ristic">Nikola Ristić</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="censorship-resistant-sealed-bid-auctions-on-blockchains" data-year="2025" data-tags="fairness privacy" data-venue="ePrint" data-team="orestis" data-search="censorship-resistant sealed-bid auctions on blockchains eprint orestis alpos lioba heimbach kartik nayak sarisht wadhwa fairness privacy">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2025</span><button type="button" class="lib-tag" data-tag="fairness">fairness</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2025/2127.pdf" target="_blank" rel="noopener">Censorship-Resistant Sealed-Bid Auctions on Blockchains</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="orestis">Orestis Alpos</button><span class="sep">, </span><span class="who">Lioba Heimbach</span><span class="sep">, </span><span class="who">Kartik Nayak</span><span class="sep">, </span><span class="who">Sarisht Wadhwa</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2024">
+        <h2 class="lib-y">2024</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="blind-multisignatures-for-anonymous-tokens-with-decentralize" data-year="2024" data-tags="signatures privacy decentralization" data-venue="CCS" data-team="nikolas" data-search="blind multisignatures for anonymous tokens with decentralized issuance ccs ioanna karantaidou omar renawi foteini baldimtsi nikolaos kamarinakis jonathan katz julian loss signatures privacy decentralization">
+            <p class="lib-meta"><span class="lib-venue">CCS 2024</span><button type="button" class="lib-tag" data-tag="signatures">signatures</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button><button type="button" class="lib-tag" data-tag="decentralization">decentralization</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2024/1406.pdf" target="_blank" rel="noopener">Blind Multisignatures for Anonymous Tokens with Decentralized Issuance</a></h3>
+            <p class="lib-who"><span class="who">Ioanna Karantaidou</span><span class="sep">, </span><span class="who">Omar Renawi</span><span class="sep">, </span><span class="who">Foteini Baldimtsi</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="nikolas">Nikolaos Kamarinakis</button><span class="sep">, </span><span class="who">Jonathan Katz</span><span class="sep">, </span><span class="who">Julian Loss</span></p>
+          </li>
+          <li class="lib-row" id="publicly-verifiable-secret-sharing-over-class-groups-and-app" data-year="2024" data-tags="pvss mpc yoso" data-venue="EUROCRYPT" data-team="bernardo" data-search="publicly verifiable secret sharing over class groups and applications to dkg and yoso eurocrypt ignacio cascudo bernardo david pvss mpc yoso">
+            <p class="lib-meta"><span class="lib-venue">EUROCRYPT 2024</span><button type="button" class="lib-tag" data-tag="pvss">pvss</button><button type="button" class="lib-tag" data-tag="mpc">mpc</button><button type="button" class="lib-tag" data-tag="yoso">yoso</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2023/1651.pdf" target="_blank" rel="noopener">Publicly Verifiable Secret Sharing over Class Groups and Applications to DKG and YOSO</a></h3>
+            <p class="lib-who"><span class="who">Ignacio Cascudo</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button></p>
+          </li>
+          <li class="lib-row" id="light-clients-for-lazy-blockchains" data-year="2024" data-tags="light-clients" data-venue="FC" data-team="dionysis" data-search="light clients for lazy blockchains fc ertem nusret tas dionysis zindros lei yang david tse light-clients">
+            <p class="lib-meta"><span class="lib-venue">FC 2024</span><button type="button" class="lib-tag" data-tag="light-clients">light-clients</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2203.15968v2" target="_blank" rel="noopener">Light Clients for Lazy Blockchains</a></h3>
+            <p class="lib-who"><span class="who">Ertem Nusret Tas</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button><span class="sep">, </span><span class="who">Lei Yang</span><span class="sep">, </span><span class="who">David Tse</span></p>
+          </li>
+          <li class="lib-row" id="musketeer" data-year="2024" data-tags="payment-channels" data-venue="AFT" data-team="zeta" data-search="musketeer: incentive-compatible rebalancing for payment channel networks aft zeta avarikioti stefan schmid samarth tiwari payment-channels">
+            <p class="lib-meta"><span class="lib-venue">AFT 2024</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2023/938.pdf" target="_blank" rel="noopener">Musketeer: Incentive-Compatible Rebalancing for Payment Channel Networks</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Stefan Schmid</span><span class="sep">, </span><span class="who">Samarth Tiwari</span></p>
+          </li>
+          <li class="lib-row" id="securing-lightning-channels-against-rational-miners" data-year="2024" data-tags="lightning-network payment-channels" data-venue="CCS" data-team="lukas zeta" data-search="securing lightning channels against rational miners ccs lukas aumayr zeta avarikioti matteo maffei subhra mazumdar lightning-network payment-channels">
+            <p class="lib-meta"><span class="lib-venue">CCS 2024</span><button type="button" class="lib-tag" data-tag="lightning-network">lightning-network</button><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2024/826.pdf" target="_blank" rel="noopener">Securing Lightning Channels against Rational Miners</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="lukas">Lukas Aumayr</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Matteo Maffei</span><span class="sep">, </span><span class="who">Subhra Mazumdar</span></p>
+          </li>
+          <li class="lib-row" id="on-chain-timestamps-are-accurate" data-year="2024" data-tags="consensus" data-venue="FC" data-team="apostolos dionysis" data-search="on-chain timestamps are accurate fc apostolos tzinas srivatsan sridhar dionysis zindros consensus">
+            <p class="lib-meta"><span class="lib-venue">FC 2024</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2023/1648.pdf" target="_blank" rel="noopener">On-Chain Timestamps Are Accurate</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="apostolos">Apostolos Tzinas</button><span class="sep">, </span><span class="who">Srivatsan Sridhar</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="asymmetric-distributed-trust" data-year="2024" data-tags="consensus" data-venue="DC" data-team="orestis" data-search="asymmetric distributed trust dc orestis alpos christian cachin björn tackmann luca zanolini consensus">
+            <p class="lib-meta"><span class="lib-venue">DC 2024</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/1906.09314.pdf" target="_blank" rel="noopener">Asymmetric Distributed Trust</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="orestis">Orestis Alpos</button><span class="sep">, </span><span class="who">Christian Cachin</span><span class="sep">, </span><span class="who">Björn Tackmann</span><span class="sep">, </span><span class="who">Luca Zanolini</span></p>
+          </li>
+          <li class="lib-row" id="a-better-proof-of-work-fork-choice-rule" data-year="2024" data-tags="proof-of-work consensus" data-venue="ePrint" data-team="apostolos dionysis" data-search="a better proof-of-work fork choice rule eprint karl kreder shreekara shastry apostolos tzinas sriram vishwanath dionysis zindros proof-of-work consensus">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2024</span><button type="button" class="lib-tag" data-tag="proof-of-work">proof-of-work</button><button type="button" class="lib-tag" data-tag="consensus">consensus</button><span class="lib-partner">Partner project · Quai Network</span></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2024/200.pdf" target="_blank" rel="noopener">A Better Proof-of-Work Fork Choice Rule</a></h3>
+            <p class="lib-who"><span class="who">Karl Kreder</span><span class="sep">, </span><span class="who">Shreekara Shastry</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="apostolos">Apostolos Tzinas</button><span class="sep">, </span><span class="who">Sriram Vishwanath</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="bribe-fork" data-year="2024" data-tags="payment-channels" data-venue="arXiv" data-team="zeta" data-search="bribe &amp; fork: cheap bribing attacks via forking threat arxiv zeta avarikioti paweł kędzior tomasz lizurej tomasz michalak payment-channels">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2024</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2402.01363v1" target="_blank" rel="noopener">Bribe &amp; Fork: Cheap Bribing Attacks via Forking Threat</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Paweł Kędzior</span><span class="sep">, </span><span class="who">Tomasz Lizurej</span><span class="sep">, </span><span class="who">Tomasz Michalak</span></p>
+          </li>
+          <li class="lib-row" id="rollerblade" data-year="2024" data-tags="consensus" data-venue="ePrint" data-team="dionysis apostolos" data-search="rollerblade: replicated distributed protocol emulation on top of ledgers eprint dionysis zindros apostolos tzinas david tse consensus">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2024</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2024/210.pdf" target="_blank" rel="noopener">Rollerblade: Replicated Distributed Protocol Emulation on Top of Ledgers</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="apostolos">Apostolos Tzinas</button><span class="sep">, </span><span class="who">David Tse</span></p>
+          </li>
+          <li class="lib-row" id="blink" data-year="2024" data-tags="proof-of-work light-clients interoperability" data-venue="FC" data-team="lukas zeta giulia dionysis" data-search="blink: an optimal proof of proof-of-work fc lukas aumayr zeta avarikioti matteo maffei giulia scaffino dionysis zindros proof-of-work light-clients interoperability">
+            <p class="lib-meta"><span class="lib-venue">FC 2024</span><button type="button" class="lib-tag" data-tag="proof-of-work">proof-of-work</button><button type="button" class="lib-tag" data-tag="light-clients">light-clients</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2024/692.pdf" target="_blank" rel="noopener">Blink: An Optimal Proof of Proof-of-Work</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="lukas">Lukas Aumayr</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Matteo Maffei</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="giulia">Giulia Scaffino</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="bitvm" data-year="2024" data-tags="zero-knowledge interoperability bitcoin" data-venue="ePrint" data-team="lukas zeta" data-search="bitvm: quasi-turing complete computation on bitcoin eprint lukas aumayr zeta avarikioti robin linus matteo maffei andrea pelosi christos stefo alexei zamyatin zero-knowledge interoperability bitcoin">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2024</span><button type="button" class="lib-tag" data-tag="zero-knowledge">zero-knowledge</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2024/1995.pdf" target="_blank" rel="noopener">BitVM: Quasi-Turing Complete Computation on Bitcoin</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="lukas">Lukas Aumayr</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Robin Linus</span><span class="sep">, </span><span class="who">Matteo Maffei</span><span class="sep">, </span><span class="who">Andrea Pelosi</span><span class="sep">, </span><span class="who">Christos Stefo</span><span class="sep">, </span><span class="who">Alexei Zamyatin</span></p>
+          </li>
+          <li class="lib-row" id="measuring-arbitrage-losses-and-profitability-of-amm-liquidit" data-year="2024" data-tags="defi" data-venue="arXiv" data-team="" data-search="measuring arbitrage losses and profitability of amm liquidity arxiv robin fritsch andrea canidio defi">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2024</span><button type="button" class="lib-tag" data-tag="defi">defi</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2404.05803" target="_blank" rel="noopener">Measuring Arbitrage Losses and Profitability of AMM Liquidity</a></h3>
+            <p class="lib-who"><span class="who">Robin Fritsch</span><span class="sep">, </span><span class="who">Andrea Canidio</span></p>
+          </li>
+          <li class="lib-row" id="sok-3" data-year="2024" data-tags="defi" data-venue="arXiv" data-team="" data-search="sok: attacks on daos arxiv rainer feichtinger robin fritsch lioba heimbach yann vonlanthen roger wattenhofer defi">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2024</span><button type="button" class="lib-tag" data-tag="defi">defi</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2406.15071" target="_blank" rel="noopener">Sok: Attacks on DAOs</a></h3>
+            <p class="lib-who"><span class="who">Rainer Feichtinger</span><span class="sep">, </span><span class="who">Robin Fritsch</span><span class="sep">, </span><span class="who">Lioba Heimbach</span><span class="sep">, </span><span class="who">Yann Vonlanthen</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2023">
+        <h2 class="lib-y">2023</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="new-design-techniques-for-efficient-arithmetization-oriented" data-year="2023" data-tags="zero-knowledge" data-venue="CRYPTO" data-team="pyrros" data-search="new design techniques for efficient arithmetization-oriented hash functions: anemoi permutations and jive compression mode crypto clémence bouvier1 pierre briaud pyrros chaidos léo perrin robin salen vesselin velichkov danny willems zero-knowledge">
+            <p class="lib-meta"><span class="lib-venue">CRYPTO 2023</span><button type="button" class="lib-tag" data-tag="zero-knowledge">zero-knowledge</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2022/840.pdf" target="_blank" rel="noopener">New Design Techniques for Efficient Arithmetization-Oriented Hash Functions: Anemoi Permutations and Jive Compression Mode</a></h3>
+            <p class="lib-who"><span class="who">Clémence Bouvier1</span><span class="sep">, </span><span class="who">Pierre Briaud</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="pyrros">Pyrros Chaidos</button><span class="sep">, </span><span class="who">Léo Perrin</span><span class="sep">, </span><span class="who">Robin Salen</span><span class="sep">, </span><span class="who">Vesselin Velichkov</span><span class="sep">, </span><span class="who">Danny Willems</span></p>
+          </li>
+          <li class="lib-row" id="mt-random" data-year="2023" data-tags="randomness pvss" data-venue="ACNS" data-team="bernardo" data-search="mt. random: multi-tiered randomness beacons acns ignacio cascudo bernardo david omer shlomovits denis varlakov randomness pvss">
+            <p class="lib-meta"><span class="lib-venue">ACNS 2023</span><button type="button" class="lib-tag" data-tag="randomness">randomness</button><button type="button" class="lib-tag" data-tag="pvss">pvss</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2021/1096.pdf" target="_blank" rel="noopener">Mt. Random: Multi-tiered randomness beacons</a></h3>
+            <p class="lib-who"><span class="who">Ignacio Cascudo</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Omer Shlomovits</span><span class="sep">, </span><span class="who">Denis Varlakov</span></p>
+          </li>
+          <li class="lib-row" id="fairpos" data-year="2023" data-tags="proof-of-stake front-running" data-venue="AFT" data-team="bernardo" data-search="fairpos: input fairness in permissionless consensus aft james hsin-yu chiang bernardo david ittay eyal tiantian gong proof-of-stake front-running">
+            <p class="lib-meta"><span class="lib-venue">AFT 2023</span><button type="button" class="lib-tag" data-tag="proof-of-stake">proof-of-stake</button><button type="button" class="lib-tag" data-tag="front-running">front-running</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2022/1442.pdf" target="_blank" rel="noopener">FairPoS: Input Fairness in Permissionless Consensus</a></h3>
+            <p class="lib-who"><span class="who">James Hsin-yu Chiang</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Ittay Eyal</span><span class="sep">, </span><span class="who">Tiantian Gong</span></p>
+          </li>
+          <li class="lib-row" id="proofs-of-proof-of-stake-with-sublinear-complexity" data-year="2023" data-tags="proof-of-stake light-clients interoperability" data-venue="AFT" data-team="dionysis" data-search="proofs of proof-of-stake with sublinear complexity aft shresth agrawal joachim neu ertem nusret tas dionysis zindros proof-of-stake light-clients interoperability">
+            <p class="lib-meta"><span class="lib-venue">AFT 2023</span><button type="button" class="lib-tag" data-tag="proof-of-stake">proof-of-stake</button><button type="button" class="lib-tag" data-tag="light-clients">light-clients</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2209.08673.pdf" target="_blank" rel="noopener">Proofs of Proof-of-Stake with Sublinear Complexity</a></h3>
+            <p class="lib-who"><span class="who">Shresth Agrawal</span><span class="sep">, </span><span class="who">Joachim Neu</span><span class="sep">, </span><span class="who">Ertem Nusret Tas</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="cassiopeia" data-year="2023" data-tags="witness-encryption pvss smart-contracts" data-venue="FC" data-team="dionysis" data-search="cassiopeia: practical on-chain witness encryption fc schwinn saereesitthipitak dionysis zindros witness-encryption pvss smart-contracts">
+            <p class="lib-meta"><span class="lib-venue">FC 2023</span><button type="button" class="lib-tag" data-tag="witness-encryption">witness-encryption</button><button type="button" class="lib-tag" data-tag="pvss">pvss</button><button type="button" class="lib-tag" data-tag="smart-contracts">smart-contracts</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2023/635.pdf" target="_blank" rel="noopener">Cassiopeia: Practical On-Chain Witness Encryption</a></h3>
+            <p class="lib-who"><span class="who">Schwinn Saereesitthipitak</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="sok-5" data-year="2023" data-tags="defi mpc privacy zero-knowledge" data-venue="AFT" data-team="bernardo" data-search="sok: privacy-enhancing technologies in finance aft carsten baum james hsin-yu chiang bernardo david tore kasper frederiksen defi mpc privacy zero-knowledge">
+            <p class="lib-meta"><span class="lib-venue">AFT 2023</span><button type="button" class="lib-tag" data-tag="defi">defi</button><button type="button" class="lib-tag" data-tag="mpc">mpc</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button><button type="button" class="lib-tag" data-tag="zero-knowledge">zero-knowledge</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2023/122.pdf" target="_blank" rel="noopener">SoK: Privacy-Enhancing Technologies in Finance</a></h3>
+            <p class="lib-who"><span class="who">Carsten Baum</span><span class="sep">, </span><span class="who">James Hsin-yu Chiang</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Tore Kasper Frederiksen</span></p>
+          </li>
+          <li class="lib-row" id="perfect-mpc-over-layered-graphs" data-year="2023" data-tags="mpc yoso" data-venue="CRYPTO" data-team="bernardo" data-search="perfect mpc over layered graphs crypto bernardo david giovanni deligios aarushi goel yuval ishai anders konring eyal kushilevitz chen-da liu-zhang varun narayanan mpc yoso">
+            <p class="lib-meta"><span class="lib-venue">CRYPTO 2023</span><button type="button" class="lib-tag" data-tag="mpc">mpc</button><button type="button" class="lib-tag" data-tag="yoso">yoso</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2023/330.pdf" target="_blank" rel="noopener">Perfect MPC over Layered Graphs</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Giovanni Deligios</span><span class="sep">, </span><span class="who">Aarushi Goel</span><span class="sep">, </span><span class="who">Yuval Ishai</span><span class="sep">, </span><span class="who">Anders Konring</span><span class="sep">, </span><span class="who">Eyal Kushilevitz</span><span class="sep">, </span><span class="who">Chen-Da Liu-Zhang</span><span class="sep">, </span><span class="who">Varun Narayanan</span></p>
+          </li>
+          <li class="lib-row" id="towards-a-game-theoretic-security-analysis-of-off-chain-prot" data-year="2023" data-tags="payment-channels fairness" data-venue="CSF" data-team="zeta" data-search="towards a game-theoretic security analysis of off-chain protocols csf sophie rain zeta avarikioti laura kovács matteo maffei payment-channels fairness">
+            <p class="lib-meta"><span class="lib-venue">CSF 2023</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button><button type="button" class="lib-tag" data-tag="fairness">fairness</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2109.07429.pdf" target="_blank" rel="noopener">Towards a game-theoretic security analysis of off-chain protocols</a></h3>
+            <p class="lib-who"><span class="who">Sophie Rain</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Laura Kovács</span><span class="sep">, </span><span class="who">Matteo Maffei</span></p>
+          </li>
+          <li class="lib-row" id="lightning-creation-games" data-year="2023" data-tags="payment-channels bitcoin" data-venue="ICDCS" data-team="zeta" data-search="lightning creation games icdcs zeta avarikioti tomasz lizurej tomasz michalak michelle yeo payment-channels bitcoin">
+            <p class="lib-meta"><span class="lib-venue">ICDCS 2023</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2306.16006.pdf" target="_blank" rel="noopener">Lightning Creation Games</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Tomasz Lizurej</span><span class="sep">, </span><span class="who">Tomasz Michalak</span><span class="sep">, </span><span class="who">Michelle Yeo</span></p>
+          </li>
+          <li class="lib-row" id="fnf-bft" data-year="2023" data-tags="consensus" data-venue="SIROCCO" data-team="zeta" data-search="fnf-bft: a bft protocol with provable performance under attack sirocco zeta avarikioti lioba heimbach roland schmid laurent vanbever roger wattenhofer patrick wintermeyer consensus">
+            <p class="lib-meta"><span class="lib-venue">SIROCCO 2023</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button></p>
+            <h3 class="lib-name"><a href="https://tik-old.ee.ethz.ch/file/34168cbbbcfa75bf48c87a84844b3ae9/FnF_BFT__SIROCCO_2023_-1.pdf" target="_blank" rel="noopener">FnF-BFT: A BFT Protocol with Provable Performance Under Attack</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Lioba Heimbach</span><span class="sep">, </span><span class="who">Roland Schmid</span><span class="sep">, </span><span class="who">Laurent Vanbever</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span><span class="sep">, </span><span class="who">Patrick Wintermeyer</span></p>
+          </li>
+          <li class="lib-row" id="divide-scale" data-year="2023" data-tags="sharding" data-venue="SIROCCO" data-team="zeta" data-search="divide &amp; scale: formalization and roadmap to robust sharding sirocco zeta avarikioti antoine desjardins lefteris kokoris-kogias roger wattenhofer sharding">
+            <p class="lib-meta"><span class="lib-venue">SIROCCO 2023</span><button type="button" class="lib-tag" data-tag="sharding">sharding</button></p>
+            <h3 class="lib-name"><a href="https://drive.google.com/file/d/1EKbY-8rCNj7zDTuVYcj5WAiFX2hYwqai/view" target="_blank" rel="noopener">Divide &amp; Scale: Formalization and Roadmap to Robust Sharding</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Antoine Desjardins</span><span class="sep">, </span><span class="who">Lefteris Kokoris-Kogias</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span></p>
+          </li>
+          <li class="lib-row" id="glimpse" data-year="2023" data-tags="proof-of-work light-clients interoperability" data-venue="USENIX" data-team="giulia lukas zeta" data-search="glimpse: on-demand pow light client with constant-size storage for defi usenix giulia scaffino lukas aumayr zeta avarikioti matteo maffei proof-of-work light-clients interoperability">
+            <p class="lib-meta"><span class="lib-venue">USENIX 2023</span><button type="button" class="lib-tag" data-tag="proof-of-work">proof-of-work</button><button type="button" class="lib-tag" data-tag="light-clients">light-clients</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://www.usenix.org/system/files/usenixsecurity23-scaffino.pdf" target="_blank" rel="noopener">Glimpse: On-Demand PoW Light Client with Constant-Size Storage for DeFi</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="giulia">Giulia Scaffino</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="lukas">Lukas Aumayr</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Matteo Maffei</span></p>
+          </li>
+          <li class="lib-row" id="papr" data-year="2023" data-tags="privacy" data-venue="CTRSA" data-team="bernardo" data-search="papr: publicly auditable privacy revocation for anonymous credentials ctrsa joakim brorsson bernardo david lorenzo gentile elena pagnin paul stankovski wagner privacy">
+            <p class="lib-meta"><span class="lib-venue">CTRSA 2023</span><button type="button" class="lib-tag" data-tag="privacy">privacy</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2023/137.pdf" target="_blank" rel="noopener">PAPR: Publicly auditable privacy revocation for anonymous credentials</a></h3>
+            <p class="lib-who"><span class="who">Joakim Brorsson</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Lorenzo Gentile</span><span class="sep">, </span><span class="who">Elena Pagnin</span><span class="sep">, </span><span class="who">Paul Stankovski Wagner</span></p>
+          </li>
+          <li class="lib-row" id="a-decentralized-information-marketplace-preserving-input-and" data-year="2023" data-tags="privacy mpc" data-venue="DEC" data-team="bernardo" data-search="a decentralized information marketplace preserving input and output privacy dec steven golob sikha pentyala rafael dowsley bernardo david mario larangeira martine de cock anderson nascimento privacy mpc">
+            <p class="lib-meta"><span class="lib-venue">DEC 2023</span><button type="button" class="lib-tag" data-tag="privacy">privacy</button><button type="button" class="lib-tag" data-tag="mpc">mpc</button></p>
+            <h3 class="lib-name"><a href="https://dl.acm.org/doi/pdf/10.1145/3600046.3600047" target="_blank" rel="noopener">A Decentralized Information Marketplace Preserving Input and Output Privacy</a></h3>
+            <p class="lib-who"><span class="who">Steven Golob</span><span class="sep">, </span><span class="who">Sikha Pentyala</span><span class="sep">, </span><span class="who">Rafael Dowsley</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Mario Larangeira</span><span class="sep">, </span><span class="who">Martine De Cock</span><span class="sep">, </span><span class="who">Anderson Nascimento</span></p>
+          </li>
+          <li class="lib-row" id="eagle" data-year="2023" data-tags="smart-contracts mpc" data-venue="FC" data-team="bernardo" data-search="eagle: efficient privacy preserving smart contracts fc carsten baum james hsin-yu chiang bernardo david tore kasper frederiksen smart-contracts mpc">
+            <p class="lib-meta"><span class="lib-venue">FC 2023</span><button type="button" class="lib-tag" data-tag="smart-contracts">smart-contracts</button><button type="button" class="lib-tag" data-tag="mpc">mpc</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2022/1435.pdf" target="_blank" rel="noopener">Eagle: Efficient privacy preserving smart contracts</a></h3>
+            <p class="lib-who"><span class="who">Carsten Baum</span><span class="sep">, </span><span class="who">James Hsin-yu Chiang</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Tore Kasper Frederiksen</span></p>
+          </li>
+          <li class="lib-row" id="local-differential-privacy-in-voting" data-year="2023" data-tags="voting privacy" data-venue="ITASEC" data-team="bernardo" data-search="local differential privacy in voting itasec rosario giustolisi bernardo david victor mortensen morten pedersen voting privacy">
+            <p class="lib-meta"><span class="lib-venue">ITASEC 2023</span><button type="button" class="lib-tag" data-tag="voting">voting</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button></p>
+            <h3 class="lib-name"><a href="https://ceur-ws.org/Vol-3488/paper16.pdf" target="_blank" rel="noopener">Local Differential Privacy in Voting</a></h3>
+            <p class="lib-who"><span class="who">Rosario Giustolisi</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Victor Mortensen</span><span class="sep">, </span><span class="who">Morten Pedersen</span></p>
+          </li>
+          <li class="lib-row" id="craft" data-year="2023" data-tags="universal-composability timelock verifiable-delay-functions randomness" data-venue="PKC" data-team="bernardo" data-search="craft: composable randomness beacons and output-independent abort mpc from time pkc carsten baum bernardo david rafael dowsley ravi kishore jesper buus nielsen sabine oechsner universal-composability timelock verifiable-delay-functions randomness">
+            <p class="lib-meta"><span class="lib-venue">PKC 2023</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="timelock">timelock</button><button type="button" class="lib-tag" data-tag="verifiable-delay-functions">verifiable-delay-functions</button><button type="button" class="lib-tag" data-tag="randomness">randomness</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2020/784.pdf" target="_blank" rel="noopener">CRAFT: Composable Randomness Beacons and Output-Independent Abort MPC From Time</a></h3>
+            <p class="lib-who"><span class="who">Carsten Baum</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span><span class="sep">, </span><span class="who">Ravi Kishore</span><span class="sep">, </span><span class="who">Jesper Buus Nielsen</span><span class="sep">, </span><span class="who">Sabine Oechsner</span></p>
+          </li>
+          <li class="lib-row" id="the-principal-agent-problem-in-liquid-staking" data-year="2023" data-tags="liquid-staking" data-venue="FCWTS" data-team="apostolos dionysis" data-search="the principal–agent problem in liquid staking fcwts apostolos tzinas dionysis zindros liquid-staking">
+            <p class="lib-meta"><span class="lib-venue">FCWTS 2023</span><button type="button" class="lib-tag" data-tag="liquid-staking">liquid-staking</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2023/605.pdf" target="_blank" rel="noopener">The Principal–Agent Problem in Liquid Staking</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="apostolos">Apostolos Tzinas</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="thetacrypt-2" data-year="2023" data-tags="mpc signatures" data-venue="MIDDLEWARE" data-team="orestis" data-search="thetacrypt: a distributed service for threshold cryptography on-demand middleware orestis alpos mariarosaria barbaraci christian cachin noah schmid michael senn mpc signatures">
+            <p class="lib-meta"><span class="lib-venue">MIDDLEWARE 2023</span><button type="button" class="lib-tag" data-tag="mpc">mpc</button><button type="button" class="lib-tag" data-tag="signatures">signatures</button></p>
+            <h3 class="lib-name"><a href="https://dl.acm.org/doi/pdf/10.1145/3626564.3629100" target="_blank" rel="noopener">Thetacrypt: A Distributed Service for Threshold Cryptography On-Demand</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="orestis">Orestis Alpos</button><span class="sep">, </span><span class="who">Mariarosaria Barbaraci</span><span class="sep">, </span><span class="who">Christian Cachin</span><span class="sep">, </span><span class="who">Noah Schmid</span><span class="sep">, </span><span class="who">Michael Senn</span></p>
+          </li>
+          <li class="lib-row" id="better-safe-than-sorry" data-year="2023" data-tags="consensus" data-venue="arXiv" data-team="dionysis" data-search="better safe than sorry: recovering after adversarial majority arxiv srivatsan sridhar dionysis zindros david tse consensus">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2023</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2310.06338" target="_blank" rel="noopener">Better Safe than Sorry: Recovering after Adversarial Majority</a></h3>
+            <p class="lib-who"><span class="who">Srivatsan Sridhar</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button><span class="sep">, </span><span class="who">David Tse</span></p>
+          </li>
+          <li class="lib-row" id="cascade" data-year="2023" data-tags="timelock verifiable-delay-functions" data-venue="ePrint" data-team="bernardo" data-search="cascade: (time-based) cryptography from space communications delay eprint carsten baum bernardo david elena pagnin akira takahashi timelock verifiable-delay-functions">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2023</span><button type="button" class="lib-tag" data-tag="timelock">timelock</button><button type="button" class="lib-tag" data-tag="verifiable-delay-functions">verifiable-delay-functions</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2023/405.pdf" target="_blank" rel="noopener">CaSCaDE: (Time-Based) Cryptography from Space Communications DElay</a></h3>
+            <p class="lib-who"><span class="who">Carsten Baum</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Elena Pagnin</span><span class="sep">, </span><span class="who">Akira Takahashi</span></p>
+          </li>
+          <li class="lib-row" id="correlated-output-differential-privacy-and-applications-to-d" data-year="2023" data-tags="defi mpc" data-venue="ePrint" data-team="bernardo" data-search="correlated-output differential privacy and applications to dark pools eprint james hsin-yu chiang bernardo david mariana gama christian janos lebeda defi mpc">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2023</span><button type="button" class="lib-tag" data-tag="defi">defi</button><button type="button" class="lib-tag" data-tag="mpc">mpc</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2023/943.pdf" target="_blank" rel="noopener">Correlated-Output Differential Privacy and Applications to Dark Pools</a></h3>
+            <p class="lib-who"><span class="who">James Hsin-yu Chiang</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Mariana Gama</span><span class="sep">, </span><span class="who">Christian Janos Lebeda</span></p>
+          </li>
+          <li class="lib-row" id="updatable-privacy-preserving-blueprints" data-year="2023" data-tags="privacy zero-knowledge" data-venue="ePrint" data-team="bernardo" data-search="updatable privacy-preserving blueprints eprint bernardo david felix engelmann tore frederiksen markulf kohlweiss elena pagnin mikhail volkhov privacy zero-knowledge">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2023</span><button type="button" class="lib-tag" data-tag="privacy">privacy</button><button type="button" class="lib-tag" data-tag="zero-knowledge">zero-knowledge</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2023/1787.pdf" target="_blank" rel="noopener">Updatable Privacy-Preserving Blueprints</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Felix Engelmann</span><span class="sep">, </span><span class="who">Tore Frederiksen</span><span class="sep">, </span><span class="who">Markulf Kohlweiss</span><span class="sep">, </span><span class="who">Elena Pagnin</span><span class="sep">, </span><span class="who">Mikhail Volkhov</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2022">
+        <h2 class="lib-y">2022</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="fast" data-year="2022" data-tags="fairness privacy" data-venue="ACNS" data-team="bernardo" data-search="fast: fair auctions via secret transactions acns bernardo david lorenzo gentile mohsen pourpouneh fairness privacy">
+            <p class="lib-meta"><span class="lib-venue">ACNS 2022</span><button type="button" class="lib-tag" data-tag="fairness">fairness</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2021/264.pdf" target="_blank" rel="noopener">FAST: Fair Auctions via Secret Transactions</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Lorenzo Gentile</span><span class="sep">, </span><span class="who">Mohsen Pourpouneh</span></p>
+          </li>
+          <li class="lib-row" id="encryption-to-the-future" data-year="2022" data-tags="timelock witness-encryption" data-venue="ASIACRYPT" data-team="bernardo" data-search="encryption to the future: a paradigm for sending secret messages to future (anonymous) committees asiacrypt matteo campanelli bernardo david hamidreza khoshakhlagh anders konring jesper buus nielsen timelock witness-encryption">
+            <p class="lib-meta"><span class="lib-venue">ASIACRYPT 2022</span><button type="button" class="lib-tag" data-tag="timelock">timelock</button><button type="button" class="lib-tag" data-tag="witness-encryption">witness-encryption</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2021/1423.pdf" target="_blank" rel="noopener">Encryption to the future: a paradigm for sending secret messages to future (anonymous) committees</a></h3>
+            <p class="lib-who"><span class="who">Matteo Campanelli</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Hamidreza Khoshakhlagh</span><span class="sep">, </span><span class="who">Anders Konring</span><span class="sep">, </span><span class="who">Jesper Buus Nielsen</span></p>
+          </li>
+          <li class="lib-row" id="yolo-yoso" data-year="2022" data-tags="pvss yoso" data-venue="ASIACRYPT" data-team="bernardo" data-search="yolo yoso: fast and simple encryption and secret sharing in the yoso model asiacrypt ignacio cascudo bernardo david lydia garms anders konring pvss yoso">
+            <p class="lib-meta"><span class="lib-venue">ASIACRYPT 2022</span><button type="button" class="lib-tag" data-tag="pvss">pvss</button><button type="button" class="lib-tag" data-tag="yoso">yoso</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2022/242.pdf" target="_blank" rel="noopener">YOLO YOSO: Fast and simple encryption and secret sharing in the YOSO model</a></h3>
+            <p class="lib-who"><span class="who">Ignacio Cascudo</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Lydia Garms</span><span class="sep">, </span><span class="who">Anders Konring</span></p>
+          </li>
+          <li class="lib-row" id="hours-of-horus" data-year="2022" data-tags="wallets timelock witness-encryption" data-venue="FC" data-team="dionysis" data-search="hours of horus: keyless cryptocurrency wallets fc dionysis zindros wallets timelock witness-encryption">
+            <p class="lib-meta"><span class="lib-venue">FC 2022</span><button type="button" class="lib-tag" data-tag="wallets">wallets</button><button type="button" class="lib-tag" data-tag="timelock">timelock</button><button type="button" class="lib-tag" data-tag="witness-encryption">witness-encryption</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2021/715.pdf" target="_blank" rel="noopener">Hours of Horus: Keyless Cryptocurrency Wallets</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="sok-2" data-year="2022" data-tags="defi front-running mev" data-venue="FC" data-team="bernardo" data-search="sok: mitigation of front-running in decentralized finance fc carsten baum james hsin-yu chiang bernardo david tore kasper frederiksen lorenzo gentile defi front-running mev">
+            <p class="lib-meta"><span class="lib-venue">FC 2022</span><button type="button" class="lib-tag" data-tag="defi">defi</button><button type="button" class="lib-tag" data-tag="front-running">front-running</button><button type="button" class="lib-tag" data-tag="mev">mev</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2021/1628.pdf" target="_blank" rel="noopener">SoK: Mitigation of front-running in decentralized finance</a></h3>
+            <p class="lib-who"><span class="who">Carsten Baum</span><span class="sep">, </span><span class="who">James Hsin-yu Chiang</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Tore Kasper Frederiksen</span><span class="sep">, </span><span class="who">Lorenzo Gentile</span></p>
+          </li>
+          <li class="lib-row" id="wiser" data-year="2022" data-tags="payment-channels privacy" data-venue="AFT" data-team="zeta" data-search="wiser: increasing throughput in payment channel networks with transaction aggregation aft samarth tiwari michelle yeo zeta avarikioti iosif salem krzysztof pietrzak stefan schmid payment-channels privacy">
+            <p class="lib-meta"><span class="lib-venue">AFT 2022</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2205.11597.pdf" target="_blank" rel="noopener">Wiser: Increasing Throughput in Payment Channel Networks with Transaction Aggregation</a></h3>
+            <p class="lib-who"><span class="who">Samarth Tiwari</span><span class="sep">, </span><span class="who">Michelle Yeo</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Iosif Salem</span><span class="sep">, </span><span class="who">Krzysztof Pietrzak</span><span class="sep">, </span><span class="who">Stefan Schmid</span></p>
+          </li>
+          <li class="lib-row" id="hide-seek" data-year="2022" data-tags="payment-channels privacy" data-venue="FC" data-team="zeta" data-search="hide &amp; seek: privacy-preserving rebalancing on payment channel networks fc zeta avarikioti krzysztof pietrzak iosif salem stefan schmid samarth tiwari michelle yeo payment-channels privacy">
+            <p class="lib-meta"><span class="lib-venue">FC 2022</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2110.08848.pdf" target="_blank" rel="noopener">Hide &amp; Seek: Privacy-Preserving Rebalancing on Payment Channel Networks</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Krzysztof Pietrzak</span><span class="sep">, </span><span class="who">Iosif Salem</span><span class="sep">, </span><span class="who">Stefan Schmid</span><span class="sep">, </span><span class="who">Samarth Tiwari</span><span class="sep">, </span><span class="who">Michelle Yeo</span></p>
+          </li>
+          <li class="lib-row" id="suborn-channels" data-year="2022" data-tags="lightning-network bitcoin payment-channels" data-venue="FC" data-team="zeta orfeas" data-search="suborn channels: incentives against timelock bribes fc zeta avarikioti orfeas stefanos thyfronitis litos lightning-network bitcoin payment-channels">
+            <p class="lib-meta"><span class="lib-venue">FC 2022</span><button type="button" class="lib-tag" data-tag="lightning-network">lightning-network</button><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2022/814.pdf" target="_blank" rel="noopener">Suborn Channels: Incentives Against Timelock Bribes</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="orfeas">Orfeas Stefanos Thyfronitis Litos</button></p>
+          </li>
+          <li class="lib-row" id="public-verifiability-for-composable-protocols-without-adapti" data-year="2022" data-tags="universal-composability" data-venue="PROVSEC" data-team="bernardo" data-search="(public) verifiability for composable protocols without adaptivity or zero-knowledge provsec carsten baum bernardo david rafael dowsley universal-composability">
+            <p class="lib-meta"><span class="lib-venue">PROVSEC 2022</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2020/207.pdf" target="_blank" rel="noopener">(Public) Verifiability for Composable Protocols Without Adaptivity or Zero-Knowledge</a></h3>
+            <p class="lib-who"><span class="who">Carsten Baum</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span></p>
+          </li>
+          <li class="lib-row" id="gearbox" data-year="2022" data-tags="universal-composability sharding" data-venue="CCS" data-team="bernardo" data-search="gearbox: an efficient uc sharded ledger leveraging the safety-liveness dichotomy. ccs bernardo david bernardo magri christian matt jesper buus nielsen daniel tschudi universal-composability sharding">
+            <p class="lib-meta"><span class="lib-venue">CCS 2022</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="sharding">sharding</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2021/211.pdf" target="_blank" rel="noopener">GearBox: An Efficient UC Sharded Ledger Leveraging the Safety-Liveness Dichotomy.</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Bernardo Magri</span><span class="sep">, </span><span class="who">Christian Matt</span><span class="sep">, </span><span class="who">Jesper Buus Nielsen</span><span class="sep">, </span><span class="who">Daniel Tschudi</span></p>
+          </li>
+          <li class="lib-row" id="sok-4" data-year="2022" data-tags="decentralization" data-venue="ePrint" data-team="dimitris" data-search="sok: a stratified approach to blockchain decentralization eprint dimitris karakostas aggelos kiayias christina ovezik decentralization">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2022</span><button type="button" class="lib-tag" data-tag="decentralization">decentralization</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/2211.01291.pdf" target="_blank" rel="noopener">SoK: A Stratified Approach to Blockchain Decentralization</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="dimitris">Dimitris Karakostas</button><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">Christina Ovezik</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2021">
+        <h2 class="lib-y">2021</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="p2dex" data-year="2021" data-tags="mpc privacy fairness front-running" data-venue="ACNS" data-team="bernardo" data-search="p2dex: privacy-preserving decentralized cryptocurrency exchange acns carsten baum bernardo david tore kasper frederiksen mpc privacy fairness front-running">
+            <p class="lib-meta"><span class="lib-venue">ACNS 2021</span><button type="button" class="lib-tag" data-tag="mpc">mpc</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button><button type="button" class="lib-tag" data-tag="fairness">fairness</button><button type="button" class="lib-tag" data-tag="front-running">front-running</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2021/283.pdf" target="_blank" rel="noopener">P2DEX: privacy-preserving decentralized cryptocurrency exchange</a></h3>
+            <p class="lib-who"><span class="who">Carsten Baum</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Tore Kasper Frederiksen</span></p>
+          </li>
+          <li class="lib-row" id="tardis" data-year="2021" data-tags="timelock universal-composability" data-venue="EUROCRYPT" data-team="bernardo" data-search="tardis: a foundation of time-lock puzzles in uc eurocrypt carsten baum bernardo david rafael dowsley jesper buus nielsen sabine oechsner timelock universal-composability">
+            <p class="lib-meta"><span class="lib-venue">EUROCRYPT 2021</span><button type="button" class="lib-tag" data-tag="timelock">timelock</button><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2020/537.pdf" target="_blank" rel="noopener">TARDIS: a foundation of time-lock puzzles in UC</a></h3>
+            <p class="lib-who"><span class="who">Carsten Baum</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span><span class="sep">, </span><span class="who">Jesper Buus Nielsen</span><span class="sep">, </span><span class="who">Sabine Oechsner</span></p>
+          </li>
+          <li class="lib-row" id="the-velvet-path-to-superlight-blockchain-clients" data-year="2021" data-tags="light-clients interoperability" data-venue="AFT" data-team="dionysis" data-search="the velvet path to superlight blockchain clients aft aggelos kiayias andrianna polydouri dionysis zindros light-clients interoperability">
+            <p class="lib-meta"><span class="lib-venue">AFT 2021</span><button type="button" class="lib-tag" data-tag="light-clients">light-clients</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2020/1122.pdf" target="_blank" rel="noopener">The Velvet Path to Superlight Blockchain Clients</a></h3>
+            <p class="lib-who"><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">Andrianna Polydouri</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="mining-in-logarithmic-space" data-year="2021" data-tags="proof-of-work light-clients interoperability" data-venue="SIGSAC" data-team="dionysis" data-search="mining in logarithmic space sigsac aggelos kiayias nikos leonardos dionysis zindros proof-of-work light-clients interoperability">
+            <p class="lib-meta"><span class="lib-venue">SIGSAC 2021</span><button type="button" class="lib-tag" data-tag="proof-of-work">proof-of-work</button><button type="button" class="lib-tag" data-tag="light-clients">light-clients</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://dl.acm.org/doi/pdf/10.1145/3460120.3484784" target="_blank" rel="noopener">Mining in Logarithmic Space</a></h3>
+            <p class="lib-who"><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">Nikos Leonardos</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="sok" data-year="2021" data-tags="interoperability" data-venue="FC" data-team="dionysis" data-search="sok: communication across distributed ledgers fc alexei zamyatin mustafa al-bassam dionysis zindros eleftherios kokoris-kogias pedro moreno-sanchez aggelos kiayias william j knottenbelt interoperability">
+            <p class="lib-meta"><span class="lib-venue">FC 2021</span><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2019/1128.pdf" target="_blank" rel="noopener">SoK: Communication across distributed ledgers</a></h3>
+            <p class="lib-who"><span class="who">Alexei Zamyatin</span><span class="sep">, </span><span class="who">Mustafa Al-Bassam</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button><span class="sep">, </span><span class="who">Eleftherios Kokoris-Kogias</span><span class="sep">, </span><span class="who">Pedro Moreno-Sanchez</span><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">William J Knottenbelt</span></p>
+          </li>
+          <li class="lib-row" id="brick" data-year="2021" data-tags="payment-channels" data-venue="FC" data-team="zeta dionysis" data-search="brick: asynchronous incentive-compatible payment channels fc zeta avarikioti eleftherios kokoris-kogias roger wattenhofer dionysis zindros payment-channels">
+            <p class="lib-meta"><span class="lib-venue">FC 2021</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/1905.11360.pdf" target="_blank" rel="noopener">Brick: Asynchronous Incentive-Compatible Payment Channels</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Eleftherios Kokoris-Kogias</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="securing-proof-of-work-ledgers-via-checkpointing" data-year="2021" data-tags="proof-of-work" data-venue="ICBC" data-team="dimitris" data-search="securing proof-of-work ledgers via checkpointing icbc dimitris karakostas aggelos kiayias proof-of-work">
+            <p class="lib-meta"><span class="lib-venue">ICBC 2021</span><button type="button" class="lib-tag" data-tag="proof-of-work">proof-of-work</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2020/173.pdf" target="_blank" rel="noopener">Securing Proof-of-Work Ledgers via Checkpointing</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="dimitris">Dimitris Karakostas</button><span class="sep">, </span><span class="who">Aggelos Kiayias</span></p>
+          </li>
+          <li class="lib-row" id="soft-power" data-year="2021" data-tags="smart-contracts" data-venue="FCWTS" data-team="dionysis" data-search="soft power: upgrading chain macroeconomic policy through soft forks fcwts dionysis zindros smart-contracts">
+            <p class="lib-meta"><span class="lib-venue">FCWTS 2021</span><button type="button" class="lib-tag" data-tag="smart-contracts">smart-contracts</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2021/577.pdf" target="_blank" rel="noopener">Soft Power: Upgrading Chain Macroeconomic Policy Through Soft Forks</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="mithril" data-year="2021" data-tags="zero-knowledge signatures universal-composability" data-venue="ePrint" data-team="pyrros" data-search="mithril: stake-based threshold multisignatures eprint pyrros chaidos aggelos kiayias zero-knowledge signatures universal-composability">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2021</span><button type="button" class="lib-tag" data-tag="zero-knowledge">zero-knowledge</button><button type="button" class="lib-tag" data-tag="signatures">signatures</button><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2021/916.pdf" target="_blank" rel="noopener">Mithril: Stake-based Threshold Multisignatures</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="pyrros">Pyrros Chaidos</button><span class="sep">, </span><span class="who">Aggelos Kiayias</span></p>
+          </li>
+          <li class="lib-row" id="route-discovery-in-private-payment-channel-networks" data-year="2021" data-tags="payment-channels" data-venue="ePrint" data-team="zeta" data-search="route discovery in private payment channel networks eprint zeta avarikioti mahsa bastankhah mohammad ali maddah-ali krzysztof pietrzak jakub svoboda michelle yeo payment-channels">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2021</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2021/1539.pdf" target="_blank" rel="noopener">Route Discovery in Private Payment Channel Networks</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Mahsa Bastankhah</span><span class="sep">, </span><span class="who">Mohammad Ali Maddah-Ali</span><span class="sep">, </span><span class="who">Krzysztof Pietrzak</span><span class="sep">, </span><span class="who">Jakub Svoboda</span><span class="sep">, </span><span class="who">Michelle Yeo</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2020">
+        <h2 class="lib-y">2020</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="albatross" data-year="2020" data-tags="randomness pvss" data-venue="ASIACRYPT" data-team="bernardo" data-search="albatross: publicly attestable batched randomness based on secret sharing asiacrypt ignacio cascudo bernardo david randomness pvss">
+            <p class="lib-meta"><span class="lib-venue">ASIACRYPT 2020</span><button type="button" class="lib-tag" data-tag="randomness">randomness</button><button type="button" class="lib-tag" data-tag="pvss">pvss</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2020/644.pdf" target="_blank" rel="noopener">ALBATROSS: Publicly AttestabLe BATched Randomness Based On Secret Sharing</a></h3>
+            <p class="lib-who"><span class="who">Ignacio Cascudo</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button></p>
+          </li>
+          <li class="lib-row" id="a-composable-security-treatment-of-the-lightning-network" data-year="2020" data-tags="lightning-network" data-venue="CSF" data-team="orfeas" data-search="a composable security treatment of the lightning network csf aggelos kiayias orfeas stefanos thyfronitis litos lightning-network">
+            <p class="lib-meta"><span class="lib-venue">CSF 2020</span><button type="button" class="lib-tag" data-tag="lightning-network">lightning-network</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2019/778.pdf" target="_blank" rel="noopener">A Composable Security Treatment of the Lightning Network</a></h3>
+            <p class="lib-who"><span class="who">Aggelos Kiayias</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="orfeas">Orfeas Stefanos Thyfronitis Litos</button></p>
+          </li>
+          <li class="lib-row" id="a-gas-efficient-superlight-bitcoin-client-in-solidity" data-year="2020" data-tags="proof-of-work bitcoin smart-contracts" data-venue="AFT" data-team="dionysis" data-search="a gas-efficient superlight bitcoin client in solidity aft stelios daveas kostis karantias aggelos kiayias dionysis zindros proof-of-work bitcoin smart-contracts">
+            <p class="lib-meta"><span class="lib-venue">AFT 2020</span><button type="button" class="lib-tag" data-tag="proof-of-work">proof-of-work</button><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button><button type="button" class="lib-tag" data-tag="smart-contracts">smart-contracts</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2020/927.pdf" target="_blank" rel="noopener">A Gas-Efficient Superlight Bitcoin Client in Solidity</a></h3>
+            <p class="lib-who"><span class="who">Stelios Daveas</span><span class="sep">, </span><span class="who">Kostis Karantias</span><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="high-dimensional-approximate-r-nets" data-year="2020" data-tags="" data-venue="ALGORITHMICA" data-team="zeta" data-search="high-dimensional approximate r-nets algorithmica zeta avarikioti ioannis z emiris loukas kavouras ioannis psarros ">
+            <p class="lib-meta"><span class="lib-venue">ALGORITHMICA 2020</span></p>
+            <h3 class="lib-name"><a href="https://epubs.siam.org/doi/pdf/10.1137/1.9781611974782.2" target="_blank" rel="noopener">High-dimensional approximate r-nets</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Ioannis Z Emiris</span><span class="sep">, </span><span class="who">Loukas Kavouras</span><span class="sep">, </span><span class="who">Ioannis Psarros</span></p>
+          </li>
+          <li class="lib-row" id="updatable-blockchains" data-year="2020" data-tags="consensus" data-venue="ESORICS" data-team="dionysis" data-search="updatable blockchains esorics michele ciampi nikos karayannidis aggelos kiayias dionysis zindros consensus">
+            <p class="lib-meta"><span class="lib-venue">ESORICS 2020</span><button type="button" class="lib-tag" data-tag="consensus">consensus</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2020/887.pdf" target="_blank" rel="noopener">Updatable Blockchains</a></h3>
+            <p class="lib-who"><span class="who">Michele Ciampi</span><span class="sep">, </span><span class="who">Nikos Karayannidis</span><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="non-interactive-proofs-of-proof-of-work" data-year="2020" data-tags="proof-of-work light-clients interoperability" data-venue="FC" data-team="dionysis" data-search="non-interactive proofs of proof-of-work fc aggelos kiayias andrew miller dionysis zindros proof-of-work light-clients interoperability">
+            <p class="lib-meta"><span class="lib-venue">FC 2020</span><button type="button" class="lib-tag" data-tag="proof-of-work">proof-of-work</button><button type="button" class="lib-tag" data-tag="light-clients">light-clients</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2017/963.pdf" target="_blank" rel="noopener">Non-Interactive Proofs of Proof-of-Work</a></h3>
+            <p class="lib-who"><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">Andrew Miller</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="proof-of-burn" data-year="2020" data-tags="interoperability" data-venue="FC" data-team="dionysis" data-search="proof-of-burn fc kostis karantias aggelos kiayias dionysis zindros interoperability">
+            <p class="lib-meta"><span class="lib-venue">FC 2020</span><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2019/1096.pdf" target="_blank" rel="noopener">Proof-of-Burn</a></h3>
+            <p class="lib-who"><span class="who">Kostis Karantias</span><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="account-management-in-proof-of-stake-ledgers" data-year="2020" data-tags="proof-of-stake" data-venue="SCN" data-team="dimitris" data-search="account management in proof of stake ledgers scn dimitris karakostas aggelos kiayias mario larangeira proof-of-stake">
+            <p class="lib-meta"><span class="lib-venue">SCN 2020</span><button type="button" class="lib-tag" data-tag="proof-of-stake">proof-of-stake</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2020/525.pdf" target="_blank" rel="noopener">Account Management in Proof of Stake Ledgers</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="dimitris">Dimitris Karakostas</button><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">Mario Larangeira</span></p>
+          </li>
+          <li class="lib-row" id="efficient-composable-oblivious-transfer-from-cdh-in-the-glob" data-year="2020" data-tags="oblivious-transfer universal-composability" data-venue="CANS" data-team="bernardo" data-search="efficient composable oblivious transfer from cdh in the global random oracle model cans bernardo david rafael dowsley oblivious-transfer universal-composability">
+            <p class="lib-meta"><span class="lib-venue">CANS 2020</span><button type="button" class="lib-tag" data-tag="oblivious-transfer">oblivious-transfer</button><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2020/1291.pdf" target="_blank" rel="noopener">Efficient Composable Oblivious Transfer from CDH in the Global Random Oracle Model</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span></p>
+          </li>
+          <li class="lib-row" id="insured-mpc" data-year="2020" data-tags="mpc fairness universal-composability" data-venue="FC" data-team="bernardo" data-search="insured mpc: efficient secure computation with financial penalties fc carsten baum bernardo david rafael dowsley mpc fairness universal-composability">
+            <p class="lib-meta"><span class="lib-venue">FC 2020</span><button type="button" class="lib-tag" data-tag="mpc">mpc</button><button type="button" class="lib-tag" data-tag="fairness">fairness</button><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2018/942.pdf" target="_blank" rel="noopener">Insured MPC: Efficient secure computation with financial penalties</a></h3>
+            <p class="lib-who"><span class="who">Carsten Baum</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span></p>
+          </li>
+          <li class="lib-row" id="smart-contract-derivatives" data-year="2020" data-tags="smart-contracts" data-venue="MARBLE" data-team="dionysis" data-search="smart contract derivatives marble kostis karantias aggelos kiayias dionysis zindros smart-contracts">
+            <p class="lib-meta"><span class="lib-venue">MARBLE 2020</span><button type="button" class="lib-tag" data-tag="smart-contracts">smart-contracts</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2020/138.pdf" target="_blank" rel="noopener">Smart Contract Derivatives</a></h3>
+            <p class="lib-who"><span class="who">Kostis Karantias</span><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="txchain" data-year="2020" data-tags="light-clients" data-venue="DPMCBT" data-team="zeta" data-search="txchain: efficient cryptocurrency light clients via contingent transaction aggregation dpmcbt alexei zamyatin zeta avarikioti daniel perez william j. knottenbelt light-clients">
+            <p class="lib-meta"><span class="lib-venue">DPMCBT 2020</span><button type="button" class="lib-tag" data-tag="light-clients">light-clients</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2020/580.pdf" target="_blank" rel="noopener">TxChain: Efficient Cryptocurrency Light Clients via Contingent Transaction Aggregation</a></h3>
+            <p class="lib-who"><span class="who">Alexei Zamyatin</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Daniel Perez</span><span class="sep">, </span><span class="who">William J. Knottenbelt</span></p>
+          </li>
+          <li class="lib-row" id="ride-the-lightning" data-year="2020" data-tags="payment-channels" data-venue="FC" data-team="zeta" data-search="ride the lightning: the game theory of payment channels fc zeta avarikioti lioba heimbach yuyi wang roger wattenhofer payment-channels">
+            <p class="lib-meta"><span class="lib-venue">FC 2020</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/1912.04797.pdf" target="_blank" rel="noopener">Ride the lightning: The game theory of payment channels</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Lioba Heimbach</span><span class="sep">, </span><span class="who">Yuyi Wang</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span></p>
+          </li>
+          <li class="lib-row" id="cerberus-channels" data-year="2020" data-tags="payment-channels bitcoin" data-venue="FC" data-team="zeta orfeas" data-search="cerberus channels: incentivizing watchtowers for bitcoin fc zeta avarikioti orfeas stefanos thyfronitis litos roger wattenhofer payment-channels bitcoin">
+            <p class="lib-meta"><span class="lib-venue">FC 2020</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2019/1092.pdf" target="_blank" rel="noopener">Cerberus Channels: Incentivizing Watchtowers for Bitcoin</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="orfeas">Orfeas Stefanos Thyfronitis Litos</button><span class="sep">, </span><span class="who">Roger Wattenhofer</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2019">
+        <h2 class="lib-y">2019</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="efficient-uc-commitment-extension-with-homomorphism-for-free" data-year="2019" data-tags="universal-composability homomorphism" data-venue="ASIACRYPT" data-team="bernardo" data-search="efficient uc commitment extension with homomorphism for free (and applications) asiacrypt ignacio cascudo ivan damgård bernardo david nico döttling rafael dowsley irene giacomelli universal-composability homomorphism">
+            <p class="lib-meta"><span class="lib-venue">ASIACRYPT 2019</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="homomorphism">homomorphism</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2018/983.pdf" target="_blank" rel="noopener">Efficient UC Commitment Extension with Homomorphism for Free (and Applications)</a></h3>
+            <p class="lib-who"><span class="who">Ignacio Cascudo</span><span class="sep">, </span><span class="who">Ivan Damgård</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Nico Döttling</span><span class="sep">, </span><span class="who">Rafael Dowsley</span><span class="sep">, </span><span class="who">Irene Giacomelli</span></p>
+          </li>
+          <li class="lib-row" id="a-formal-treatment-of-hardware-wallets" data-year="2019" data-tags="wallets" data-venue="FC" data-team="dimitris" data-search="a formal treatment of hardware wallets fc myrto arapinis andriana gkaniatsou dimitris karakostas aggelos kiayias wallets">
+            <p class="lib-meta"><span class="lib-venue">FC 2019</span><button type="button" class="lib-tag" data-tag="wallets">wallets</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2019/034.pdf" target="_blank" rel="noopener">A formal treatment of hardware wallets</a></h3>
+            <p class="lib-who"><span class="who">Myrto Arapinis</span><span class="sep">, </span><span class="who">Andriana Gkaniatsou</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dimitris">Dimitris Karakostas</button><span class="sep">, </span><span class="who">Aggelos Kiayias</span></p>
+          </li>
+          <li class="lib-row" id="high-dimensional-clustering-with-r-nets" data-year="2019" data-tags="" data-venue="AAAI" data-team="zeta" data-search="high dimensional clustering with r-nets aaai zeta avarikioti alain ryser yuyi wang roger wattenhofer ">
+            <p class="lib-meta"><span class="lib-venue">AAAI 2019</span></p>
+            <h3 class="lib-name"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/4189/4067" target="_blank" rel="noopener">High Dimensional Clustering with r-nets</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Alain Ryser</span><span class="sep">, </span><span class="who">Yuyi Wang</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span></p>
+          </li>
+          <li class="lib-row" id="proof-of-work-sidechains" data-year="2019" data-tags="proof-of-work light-clients interoperability" data-venue="FC" data-team="dionysis" data-search="proof-of-work sidechains fc aggelos kiayias dionysis zindros proof-of-work light-clients interoperability">
+            <p class="lib-meta"><span class="lib-venue">FC 2019</span><button type="button" class="lib-tag" data-tag="proof-of-work">proof-of-work</button><button type="button" class="lib-tag" data-tag="light-clients">light-clients</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2018/1048.pdf" target="_blank" rel="noopener">Proof-of-Work Sidechains</a></h3>
+            <p class="lib-who"><span class="who">Aggelos Kiayias</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="royale" data-year="2019" data-tags="universal-composability fairness" data-venue="FC" data-team="bernardo" data-search="royale: a framework for universally composable card games with financial rewards and penalties enforcement fc bernardo david rafael dowsley mario larangeira universal-composability fairness">
+            <p class="lib-meta"><span class="lib-venue">FC 2019</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="fairness">fairness</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2018/157.pdf" target="_blank" rel="noopener">ROYALE: a framework for universally composable card games with financial rewards and penalties enforcement</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span><span class="sep">, </span><span class="who">Mario Larangeira</span></p>
+          </li>
+          <li class="lib-row" id="a-puff-of-steem" data-year="2019" data-tags="decentralization" data-venue="TOKENOMICS" data-team="orfeas" data-search="a puff of steem: security analysis of decentralized content curation tokenomics aggelos kiayias benjamin livshits andrés monteoliva mosteiro orfeas stefanos thyfronitis litos decentralization">
+            <p class="lib-meta"><span class="lib-venue">TOKENOMICS 2019</span><button type="button" class="lib-tag" data-tag="decentralization">decentralization</button></p>
+            <h3 class="lib-name"><a href="https://www.pure.ed.ac.uk/ws/portalfiles/portal/129969711/A_Puff_of_Steem_KIAYIAS_DOA13012020_VOR_CC_BY.pdf" target="_blank" rel="noopener">A Puff of Steem: Security Analysis of Decentralized Content Curation</a></h3>
+            <p class="lib-who"><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">Benjamin Livshits</span><span class="sep">, </span><span class="who">Andrés Monteoliva Mosteiro</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="orfeas">Orfeas Stefanos Thyfronitis Litos</button></p>
+          </li>
+          <li class="lib-row" id="compact-storage-of-superblocks-for-nipopow-applications" data-year="2019" data-tags="proof-of-work interoperability" data-venue="MARBLE" data-team="dionysis" data-search="compact storage of superblocks for nipopow applications marble kostis karantias aggelos kiayias dionysis zindros proof-of-work interoperability">
+            <p class="lib-meta"><span class="lib-venue">MARBLE 2019</span><button type="button" class="lib-tag" data-tag="proof-of-work">proof-of-work</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2019/1444.pdf" target="_blank" rel="noopener">Compact storage of superblocks for NiPoPoW applications</a></h3>
+            <p class="lib-who"><span class="who">Kostis Karantias</span><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="proof-of-stake-sidechains" data-year="2019" data-tags="proof-of-stake light-clients interoperability" data-venue="S&amp;P" data-team="dionysis" data-search="proof-of-stake sidechains s&amp;p peter gaži aggelos kiayias dionysis zindros proof-of-stake light-clients interoperability">
+            <p class="lib-meta"><span class="lib-venue">S&amp;P 2019</span><button type="button" class="lib-tag" data-tag="proof-of-stake">proof-of-stake</button><button type="button" class="lib-tag" data-tag="light-clients">light-clients</button><button type="button" class="lib-tag" data-tag="interoperability">interoperability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2018/1239.pdf" target="_blank" rel="noopener">Proof-of-Stake Sidechains</a></h3>
+            <p class="lib-who"><span class="who">Peter Gaži</span><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="cryptocurrency-egalitarianism" data-year="2019" data-tags="proof-of-work proof-of-stake" data-venue="TOKENOMICS" data-team="dimitris dionysis" data-search="cryptocurrency egalitarianism: a quantitative approach tokenomics dimitris karakostas aggelos kiayias christos nasikas dionysis zindros proof-of-work proof-of-stake">
+            <p class="lib-meta"><span class="lib-venue">TOKENOMICS 2019</span><button type="button" class="lib-tag" data-tag="proof-of-work">proof-of-work</button><button type="button" class="lib-tag" data-tag="proof-of-stake">proof-of-stake</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/1907.02434" target="_blank" rel="noopener">Cryptocurrency Egalitarianism: A Quantitative Approach</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="dimitris">Dimitris Karakostas</button><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">Christos Nasikas</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="payment-networks-as-creation-games" data-year="2019" data-tags="payment-channels" data-venue="DPMCBT" data-team="zeta" data-search="payment networks as creation games dpmcbt zeta avarikioti rolf scheuner roger wattenhofer payment-channels">
+            <p class="lib-meta"><span class="lib-venue">DPMCBT 2019</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/1908.00436.pdf" target="_blank" rel="noopener">Payment Networks as Creation Games</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Rolf Scheuner</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span></p>
+          </li>
+          <li class="lib-row" id="online-payment-network-design" data-year="2019" data-tags="payment-channels" data-venue="ESORICS" data-team="zeta" data-search="online payment network design esorics zeta avarikioti kenan besic yuyi wang roger wattenhofer payment-channels">
+            <p class="lib-meta"><span class="lib-venue">ESORICS 2019</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/1908.00432" target="_blank" rel="noopener">Online Payment Network Design</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Kenan Besic</span><span class="sep">, </span><span class="who">Yuyi Wang</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span></p>
+          </li>
+          <li class="lib-row" id="bitcoin-security-under-temporary-dishonest-majority" data-year="2019" data-tags="bitcoin proof-of-work consensus" data-venue="FC" data-team="zeta" data-search="bitcoin security under temporary dishonest majority fc zeta avarikioti lukas käppeli yuyi wang roger wattenhofer bitcoin proof-of-work consensus">
+            <p class="lib-meta"><span class="lib-venue">FC 2019</span><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button><button type="button" class="lib-tag" data-tag="proof-of-work">proof-of-work</button><button type="button" class="lib-tag" data-tag="consensus">consensus</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/1908.00427.pdf" target="_blank" rel="noopener">Bitcoin Security under Temporary Dishonest Majority</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Lukas Käppeli</span><span class="sep">, </span><span class="who">Yuyi Wang</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2018">
+        <h2 class="lib-y">2018</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="efficient-designated-verifier-non-interactive-zero-knowledge" data-year="2018" data-tags="zero-knowledge" data-venue="EUROCRYPT" data-team="pyrros" data-search="efficient designated-verifier non-interactive zero-knowledge proofs of knowledge eurocrypt pyrros chaidos geoffroy couteau zero-knowledge">
+            <p class="lib-meta"><span class="lib-venue">EUROCRYPT 2018</span><button type="button" class="lib-tag" data-tag="zero-knowledge">zero-knowledge</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2017/1029.pdf" target="_blank" rel="noopener">Efficient Designated-Verifier Non-interactive Zero-Knowledge Proofs of Knowledge</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="pyrros">Pyrros Chaidos</button><span class="sep">, </span><span class="who">Geoffroy Couteau</span></p>
+          </li>
+          <li class="lib-row" id="payment-network-design-with-fees" data-year="2018" data-tags="payment-channels" data-venue="ESORICS" data-team="zeta" data-search="payment network design with fees esorics zeta avarikioti gerrit janssen yuyi wang roger wattenhofer payment-channels">
+            <p class="lib-meta"><span class="lib-venue">ESORICS 2018</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/1810.07585.pdf" target="_blank" rel="noopener">Payment network design with fees</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Gerrit Janssen</span><span class="sep">, </span><span class="who">Yuyi Wang</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span></p>
+          </li>
+          <li class="lib-row" id="21-bringing-down-the-complexity" data-year="2018" data-tags="mpc universal-composability" data-venue="ACISP" data-team="bernardo" data-search="21-bringing down the complexity: fast composable protocols for card games without secret state acisp bernardo david rafael dowsley mario larangeira mpc universal-composability">
+            <p class="lib-meta"><span class="lib-venue">ACISP 2018</span><button type="button" class="lib-tag" data-tag="mpc">mpc</button><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2018/303.pdf" target="_blank" rel="noopener">21-bringing down the complexity: fast composable protocols for card games without secret state</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span><span class="sep">, </span><span class="who">Mario Larangeira</span></p>
+          </li>
+          <li class="lib-row" id="ouroboros-praos" data-year="2018" data-tags="proof-of-stake consensus" data-venue="EUROCRYPT" data-team="bernardo" data-search="ouroboros praos: an adaptively-secure, semi-synchronous proof-of-stake blockchain eurocrypt bernardo david peter gaži aggelos kiayias alexander russell proof-of-stake consensus">
+            <p class="lib-meta"><span class="lib-venue">EUROCRYPT 2018</span><button type="button" class="lib-tag" data-tag="proof-of-stake">proof-of-stake</button><button type="button" class="lib-tag" data-tag="consensus">consensus</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2017/573.pdf" target="_blank" rel="noopener">Ouroboros Praos: An adaptively-secure, semi-synchronous proof-of-stake blockchain</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Peter Gaži</span><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">Alexander Russell</span></p>
+          </li>
+          <li class="lib-row" id="kaleidoscope" data-year="2018" data-tags="mpc" data-venue="FC" data-team="bernardo" data-search="kaleidoscope: an efficient poker protocol with payment distribution and penalty enforcement fc bernardo david rafael dowsley mario larangeira mpc">
+            <p class="lib-meta"><span class="lib-venue">FC 2018</span><button type="button" class="lib-tag" data-tag="mpc">mpc</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2017/899.pdf" target="_blank" rel="noopener">Kaleidoscope: An efficient poker protocol with payment distribution and penalty enforcement</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span><span class="sep">, </span><span class="who">Mario Larangeira</span></p>
+          </li>
+          <li class="lib-row" id="algorithmic-channel-design" data-year="2018" data-tags="payment-channels" data-venue="ISAAC" data-team="zeta" data-search="algorithmic channel design isaac zeta avarikioti yuyi wang roger wattenhofer payment-channels">
+            <p class="lib-meta"><span class="lib-venue">ISAAC 2018</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/336835/1/LIPIcs-ISAAC-2018-16.pdf" target="_blank" rel="noopener">Algorithmic channel design</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Yuyi Wang</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span></p>
+          </li>
+          <li class="lib-row" id="mars" data-year="2018" data-tags="payment-channels" data-venue="CRYBLOCK" data-team="bernardo" data-search="mars: monetized ad-hoc routing system (a position paper) cryblock bernardo david rafael dowsley mario larangeira payment-channels">
+            <p class="lib-meta"><span class="lib-venue">CRYBLOCK 2018</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button></p>
+            <h3 class="lib-name"><a href="https://dl.acm.org/doi/10.1145/3211933.3211948" target="_blank" rel="noopener">MARS: Monetized Ad-hoc Routing System (A Position Paper)</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span><span class="sep">, </span><span class="who">Mario Larangeira</span></p>
+          </li>
+          <li class="lib-row" id="structure-and-content-of-the-visible-darknet" data-year="2018" data-tags="" data-venue="arXiv" data-team="zeta dionysis" data-search="structure and content of the visible darknet arxiv zeta avarikioti roman brunner aggelos kiayias roger wattenhofer dionysis zindros ">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2018</span></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/1811.01348.pdf" target="_blank" rel="noopener">Structure and content of the visible Darknet</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Roman Brunner</span><span class="sep">, </span><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="towards-secure-and-efficient-payment-channels" data-year="2018" data-tags="payment-channels bitcoin" data-venue="arXiv" data-team="zeta" data-search="towards secure and efficient payment channels arxiv zeta avarikioti felix laufenberg jakub sliwinski yuyi wang roger wattenhofer payment-channels bitcoin">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2018</span><button type="button" class="lib-tag" data-tag="payment-channels">payment-channels</button><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/1811.12740.pdf" target="_blank" rel="noopener">Towards secure and efficient payment channels</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Felix Laufenberg</span><span class="sep">, </span><span class="who">Jakub Sliwinski</span><span class="sep">, </span><span class="who">Yuyi Wang</span><span class="sep">, </span><span class="who">Roger Wattenhofer</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2017">
+        <h2 class="lib-y">2017</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="scrape" data-year="2017" data-tags="pvss randomness" data-venue="ACNS" data-team="bernardo" data-search="scrape: scalable randomness attested by public entities acns ignacio cascudo bernardo david pvss randomness">
+            <p class="lib-meta"><span class="lib-venue">ACNS 2017</span><button type="button" class="lib-tag" data-tag="pvss">pvss</button><button type="button" class="lib-tag" data-tag="randomness">randomness</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2017/216.pdf" target="_blank" rel="noopener">SCRAPE: Scalable randomness attested by public entities</a></h3>
+            <p class="lib-who"><span class="who">Ignacio Cascudo</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button></p>
+          </li>
+          <li class="lib-row" id="ouroboros" data-year="2017" data-tags="proof-of-stake" data-venue="CRYPTO" data-team="bernardo" data-search="ouroboros: a provably secure proof-of-stake blockchain protocol crypto aggelos kiayias alexander russell bernardo david roman oliynykov proof-of-stake">
+            <p class="lib-meta"><span class="lib-venue">CRYPTO 2017</span><button type="button" class="lib-tag" data-tag="proof-of-stake">proof-of-stake</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2016/889.pdf" target="_blank" rel="noopener">Ouroboros: A provably secure proof-of-stake blockchain protocol</a></h3>
+            <p class="lib-who"><span class="who">Aggelos Kiayias</span><span class="sep">, </span><span class="who">Alexander Russell</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Roman Oliynykov</span></p>
+          </li>
+          <li class="lib-row" id="trust-is-risk" data-year="2017" data-tags="bitcoin" data-venue="FC" data-team="orfeas dionysis" data-search="trust is risk: a decentralized financial trust platform fc orfeas stefanos thyfronitis litos dionysis zindros bitcoin">
+            <p class="lib-meta"><span class="lib-venue">FC 2017</span><button type="button" class="lib-tag" data-tag="bitcoin">bitcoin</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2017/156.pdf" target="_blank" rel="noopener">Trust is Risk: A Decentralized Financial Trust Platform</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="orfeas">Orfeas Stefanos Thyfronitis Litos</button><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="dionysis">Dionysis Zindros</button></p>
+          </li>
+          <li class="lib-row" id="a-framework-for-efficient-adaptively-secure-composable-obliv" data-year="2017" data-tags="universal-composability oblivious-transfer" data-venue="ePrint" data-team="bernardo" data-search="a framework for efficient adaptively secure composable oblivious transfer in the rom eprint paulo slm barreto bernardo david rafael dowsley kirill morozov anderson ca nascimento universal-composability oblivious-transfer">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2017</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="oblivious-transfer">oblivious-transfer</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2017/993.pdf" target="_blank" rel="noopener">A Framework for Efficient Adaptively Secure Composable Oblivious Transfer in the ROM</a></h3>
+            <p class="lib-who"><span class="who">Paulo SLM Barreto</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span><span class="sep">, </span><span class="who">Kirill Morozov</span><span class="sep">, </span><span class="who">Anderson CA Nascimento</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2016">
+        <h2 class="lib-y">2016</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="rate-1-linear-time-and-additively-homomorphic-uc-commitments" data-year="2016" data-tags="commitments universal-composability" data-venue="CRYPTO" data-team="bernardo" data-search="rate-1, linear time and additively homomorphic uc commitments crypto ignacio cascudo ivan damgård bernardo david nico döttling jesper buus nielsen commitments universal-composability">
+            <p class="lib-meta"><span class="lib-venue">CRYPTO 2016</span><button type="button" class="lib-tag" data-tag="commitments">commitments</button><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2016/137.pdf" target="_blank" rel="noopener">Rate-1, linear time and additively homomorphic UC commitments</a></h3>
+            <p class="lib-who"><span class="who">Ignacio Cascudo</span><span class="sep">, </span><span class="who">Ivan Damgård</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Nico Döttling</span><span class="sep">, </span><span class="who">Jesper Buus Nielsen</span></p>
+          </li>
+          <li class="lib-row" id="foundations-of-fully-dynamic-group-signatures" data-year="2016" data-tags="signatures" data-venue="ACNS" data-team="pyrros" data-search="foundations of fully dynamic group signatures acns jonathan bootle andrea cerulli pyrros chaidos essam ghadafi jens groth signatures">
+            <p class="lib-meta"><span class="lib-venue">ACNS 2016</span><button type="button" class="lib-tag" data-tag="signatures">signatures</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2016/368.pdf" target="_blank" rel="noopener">Foundations of Fully Dynamic Group Signatures</a></h3>
+            <p class="lib-who"><span class="who">Jonathan Bootle</span><span class="sep">, </span><span class="who">Andrea Cerulli</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="pyrros">Pyrros Chaidos</button><span class="sep">, </span><span class="who">Essam Ghadafi</span><span class="sep">, </span><span class="who">Jens Groth</span></p>
+          </li>
+          <li class="lib-row" id="beleniosrf" data-year="2016" data-tags="voting" data-venue="SIGSAC" data-team="pyrros" data-search="beleniosrf: a non-interactive receipt-free electronic voting scheme sigsac pyrros chaidos véronique cortier georg fuchsbauer david galindo voting">
+            <p class="lib-meta"><span class="lib-venue">SIGSAC 2016</span><button type="button" class="lib-tag" data-tag="voting">voting</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2015/629.pdf" target="_blank" rel="noopener">BeleniosRF: A Non-Interactive Receipt-Free Electronic Voting Scheme</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="pyrros">Pyrros Chaidos</button><span class="sep">, </span><span class="who">Véronique Cortier</span><span class="sep">, </span><span class="who">Georg Fuchsbauer</span><span class="sep">, </span><span class="who">David Galindo</span></p>
+          </li>
+          <li class="lib-row" id="efficient-zero-knowledge-arguments-for-arithmetic-circuits-i" data-year="2016" data-tags="zero-knowledge" data-venue="EUROCRYPT" data-team="pyrros" data-search="efficient zero-knowledge arguments for arithmetic circuits in the discrete log setting eurocrypt jonathan bootle andrea cerulli pyrros chaidos jens groth christophe petit zero-knowledge">
+            <p class="lib-meta"><span class="lib-venue">EUROCRYPT 2016</span><button type="button" class="lib-tag" data-tag="zero-knowledge">zero-knowledge</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2016/263.pdf" target="_blank" rel="noopener">Efficient Zero-Knowledge Arguments for Arithmetic Circuits in the Discrete Log Setting</a></h3>
+            <p class="lib-who"><span class="who">Jonathan Bootle</span><span class="sep">, </span><span class="who">Andrea Cerulli</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="pyrros">Pyrros Chaidos</button><span class="sep">, </span><span class="who">Jens Groth</span><span class="sep">, </span><span class="who">Christophe Petit</span></p>
+          </li>
+          <li class="lib-row" id="a-framework-for-efficient-homomorphic-universally-composable" data-year="2016" data-tags="universal-composability commitments" data-venue="AUCS" data-team="bernardo" data-search="a framework for efficient homomorphic universally composable commitments aucs bernardo machado david universal-composability commitments">
+            <p class="lib-meta"><span class="lib-venue">AUCS 2016</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="commitments">commitments</button></p>
+            <h3 class="lib-name"><a href="https://pure.au.dk/ws/portalfiles/portal/114777545/Bernardo_Machado_Davids_thesis.pdf" target="_blank" rel="noopener">A Framework For Efficient Homomorphic Universally Composable Commitments</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo Machado David</button></p>
+          </li>
+          <li class="lib-row" id="practical-linear-space-approximate-near-neighbors-in-high-di" data-year="2016" data-tags="" data-venue="arXiv" data-team="zeta" data-search="practical linear-space approximate near neighbors in high dimension arxiv zeta avarikioti ioannis z emiris ioannis psarros georgios samaras ">
+            <p class="lib-meta"><span class="lib-venue">arXiv 2016</span></p>
+            <h3 class="lib-name"><a href="https://arxiv.org/pdf/1612.07405.pdf" target="_blank" rel="noopener">Practical linear-space Approximate Near Neighbors in high dimension</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="zeta">Zeta Avarikioti</button><span class="sep">, </span><span class="who">Ioannis Z Emiris</span><span class="sep">, </span><span class="who">Ioannis Psarros</span><span class="sep">, </span><span class="who">Georgios Samaras</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2015">
+        <h2 class="lib-y">2015</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="unconditionally-secure-universally-composable-privacy-preser" data-year="2015" data-tags="universal-composability privacy" data-venue="TIFS" data-team="bernardo" data-search="unconditionally secure, universally composable privacy preserving linear algebra tifs bernardo david rafael dowsley jeroen van de graaf davidson marques anderson ca nascimento adriana cb pinto universal-composability privacy">
+            <p class="lib-meta"><span class="lib-venue">TIFS 2015</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button></p>
+            <h3 class="lib-name"><a href="https://dowsley.net/pdf/IEEEIFS-DDGM+16.pdf" target="_blank" rel="noopener">Unconditionally secure, universally composable privacy preserving linear algebra</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span><span class="sep">, </span><span class="who">Jeroen van de Graaf</span><span class="sep">, </span><span class="who">Davidson Marques</span><span class="sep">, </span><span class="who">Anderson CA Nascimento</span><span class="sep">, </span><span class="who">Adriana CB Pinto</span></p>
+          </li>
+          <li class="lib-row" id="efficient-zero-knowledge-proof-systems" data-year="2015" data-tags="zero-knowledge commitments" data-venue="FOSAD" data-team="pyrros" data-search="efficient zero-knowledge proof systems fosad jonathan bootle andrea cerulli pyrros chaidos jens groth zero-knowledge commitments">
+            <p class="lib-meta"><span class="lib-venue">FOSAD 2015</span><button type="button" class="lib-tag" data-tag="zero-knowledge">zero-knowledge</button><button type="button" class="lib-tag" data-tag="commitments">commitments</button></p>
+            <h3 class="lib-name"><a href="https://jbootle.github.io/Misc/fosad2015.pdf" target="_blank" rel="noopener">Efficient Zero-Knowledge Proof Systems</a></h3>
+            <p class="lib-who"><span class="who">Jonathan Bootle</span><span class="sep">, </span><span class="who">Andrea Cerulli</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="pyrros">Pyrros Chaidos</button><span class="sep">, </span><span class="who">Jens Groth</span></p>
+          </li>
+          <li class="lib-row" id="short-accountable-ring-signatures-based-on-ddh" data-year="2015" data-tags="zero-knowledge signatures" data-venue="ESORICS" data-team="pyrros" data-search="short accountable ring signatures based on ddh esorics jonathan bootle andrea cerulli pyrros chaidos essam ghadafi jens groth christophe petit zero-knowledge signatures">
+            <p class="lib-meta"><span class="lib-venue">ESORICS 2015</span><button type="button" class="lib-tag" data-tag="zero-knowledge">zero-knowledge</button><button type="button" class="lib-tag" data-tag="signatures">signatures</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2015/643.pdf" target="_blank" rel="noopener">Short Accountable Ring Signatures Based on DDH</a></h3>
+            <p class="lib-who"><span class="who">Jonathan Bootle</span><span class="sep">, </span><span class="who">Andrea Cerulli</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="pyrros">Pyrros Chaidos</button><span class="sep">, </span><span class="who">Essam Ghadafi</span><span class="sep">, </span><span class="who">Jens Groth</span><span class="sep">, </span><span class="who">Christophe Petit</span></p>
+          </li>
+          <li class="lib-row" id="making-sigma-protocols-non-interactive-without-random-oracle" data-year="2015" data-tags="zero-knowledge voting" data-venue="PKC" data-team="pyrros" data-search="making sigma-protocols non-interactive without random oracles pkc pyrros chaidos jens groth zero-knowledge voting">
+            <p class="lib-meta"><span class="lib-venue">PKC 2015</span><button type="button" class="lib-tag" data-tag="zero-knowledge">zero-knowledge</button><button type="button" class="lib-tag" data-tag="voting">voting</button></p>
+            <h3 class="lib-name"><a href="https://www.iacr.org/archive/pkc2015/90200192/90200192.pdf" target="_blank" rel="noopener">Making Sigma-protocols Non-interactive without Random Oracles</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="pyrros">Pyrros Chaidos</button><span class="sep">, </span><span class="who">Jens Groth</span></p>
+          </li>
+          <li class="lib-row" id="generalizing-efficient-multiparty-computation" data-year="2015" data-tags="mpc oblivious-transfer universal-composability" data-venue="ICITS" data-team="bernardo" data-search="generalizing efficient multiparty computation icits bernardo m david ryo nishimaki samuel ranellucci alain tapp mpc oblivious-transfer universal-composability">
+            <p class="lib-meta"><span class="lib-venue">ICITS 2015</span><button type="button" class="lib-tag" data-tag="mpc">mpc</button><button type="button" class="lib-tag" data-tag="oblivious-transfer">oblivious-transfer</button><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2015/135.pdf" target="_blank" rel="noopener">Generalizing efficient multiparty computation</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo M David</button><span class="sep">, </span><span class="who">Ryo Nishimaki</span><span class="sep">, </span><span class="who">Samuel Ranellucci</span><span class="sep">, </span><span class="who">Alain Tapp</span></p>
+          </li>
+          <li class="lib-row" id="additively-homomorphic-uc-commitments-with-optimal-amortized" data-year="2015" data-tags="universal-composability commitments" data-venue="PKC" data-team="bernardo" data-search="additively homomorphic uc commitments with optimal amortized overhead pkc ignacio cascudo pueyo ivan bjerre damgård bernardo machado david irene giacomelli jesper buus nielsen roberto trifiletti universal-composability commitments">
+            <p class="lib-meta"><span class="lib-venue">PKC 2015</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="commitments">commitments</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2014/829.pdf" target="_blank" rel="noopener">Additively Homomorphic UC commitments with Optimal Amortized Overhead</a></h3>
+            <p class="lib-who"><span class="who">Ignacio Cascudo Pueyo</span><span class="sep">, </span><span class="who">Ivan Bjerre Damgård</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo Machado David</button><span class="sep">, </span><span class="who">Irene Giacomelli</span><span class="sep">, </span><span class="who">Jesper Buus Nielsen</span><span class="sep">, </span><span class="who">Roberto Trifiletti</span></p>
+          </li>
+          <li class="lib-row" id="efficient-unconditionally-secure-comparison-and-privacy-pres" data-year="2015" data-tags="privacy" data-venue="PROVSEC" data-team="bernardo" data-search="efficient unconditionally secure comparison and privacy preserving machine learning classification protocols provsec bernardo david rafael dowsley raj katti anderson ca nascimento privacy">
+            <p class="lib-meta"><span class="lib-venue">PROVSEC 2015</span><button type="button" class="lib-tag" data-tag="privacy">privacy</button></p>
+            <h3 class="lib-name"><a href="https://dowsley.net/pdf/PROVSEC-DDKN15.pdf" target="_blank" rel="noopener">Efficient unconditionally secure comparison and privacy preserving machine learning classification protocols</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span><span class="sep">, </span><span class="who">Raj Katti</span><span class="sep">, </span><span class="who">Anderson CA Nascimento</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2014">
+        <h2 class="lib-y">2014</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="compact-vss-and-efficient-homomorphic-uc-commitments" data-year="2014" data-tags="universal-composability commitments homomorphism" data-venue="ASIACRYPT" data-team="bernardo" data-search="compact vss and efficient homomorphic uc commitments asiacrypt ivan damgård bernardo david irene giacomelli jesper buus nielsen universal-composability commitments homomorphism">
+            <p class="lib-meta"><span class="lib-venue">ASIACRYPT 2014</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="commitments">commitments</button><button type="button" class="lib-tag" data-tag="homomorphism">homomorphism</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2014/370.pdf" target="_blank" rel="noopener">Compact VSS and efficient homomorphic UC commitments</a></h3>
+            <p class="lib-who"><span class="who">Ivan Damgård</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Irene Giacomelli</span><span class="sep">, </span><span class="who">Jesper Buus Nielsen</span></p>
+          </li>
+          <li class="lib-row" id="universally-composable-oblivious-transfer-based-on-a-variant" data-year="2014" data-tags="universal-composability oblivious-transfer" data-venue="CANS" data-team="bernardo" data-search="universally composable oblivious transfer based on a variant of lpn cans bernardo david rafael dowsley anderson ca nascimento universal-composability oblivious-transfer">
+            <p class="lib-meta"><span class="lib-venue">CANS 2014</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="oblivious-transfer">oblivious-transfer</button></p>
+            <h3 class="lib-name"><a href="https://dowsley.net/pdf/CANS-DavDowNas14.pdf" target="_blank" rel="noopener">Universally composable oblivious transfer based on a variant of LPN</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Dowsley</span><span class="sep">, </span><span class="who">Anderson CA Nascimento</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2013">
+        <h2 class="lib-y">2013</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="tagged-one-time-signatures" data-year="2013" data-tags="signatures" data-venue="PKC" data-team="bernardo" data-search="tagged one-time signatures: tight security and optimal tag size pkc masayuki abe bernardo david markulf kohlweiss ryo nishimaki miyako ohkubo signatures">
+            <p class="lib-meta"><span class="lib-venue">PKC 2013</span><button type="button" class="lib-tag" data-tag="signatures">signatures</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2015/311.pdf" target="_blank" rel="noopener">Tagged one-time signatures: Tight security and optimal tag size</a></h3>
+            <p class="lib-who"><span class="who">Masayuki Abe</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Markulf Kohlweiss</span><span class="sep">, </span><span class="who">Ryo Nishimaki</span><span class="sep">, </span><span class="who">Miyako Ohkubo</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2012">
+        <h2 class="lib-y">2012</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="applying-divertibility-to-blind-ballot-copying-in-the-helios" data-year="2012" data-tags="voting privacy" data-venue="ESORICS" data-team="pyrros" data-search="applying divertibility to blind ballot copying in the helios internet voting system esorics yvo desmedt pyrros chaidos voting privacy">
+            <p class="lib-meta"><span class="lib-venue">ESORICS 2012</span><button type="button" class="lib-tag" data-tag="voting">voting</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button></p>
+            <h3 class="lib-name"><a href="http://www0.cs.ucl.ac.uk/staff/P.Chaidos/helios-esorics-cr.pdf" target="_blank" rel="noopener">Applying Divertibility to Blind Ballot Copying in the Helios Internet Voting System</a></h3>
+            <p class="lib-who"><span class="who">Yvo Desmedt</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="pyrros">Pyrros Chaidos</button></p>
+          </li>
+          <li class="lib-row" id="efficient-fully-simulatable-oblivious-transfer-from-the-mcel" data-year="2012" data-tags="oblivious-transfer" data-venue="IEICET" data-team="bernardo" data-search="efficient fully simulatable oblivious transfer from the mceliece assumptions ieicet bernardo machado david anderson ca nascimento rafael t de sousa oblivious-transfer">
+            <p class="lib-meta"><span class="lib-venue">IEICET 2012</span><button type="button" class="lib-tag" data-tag="oblivious-transfer">oblivious-transfer</button></p>
+            <h3 class="lib-name"><a href="https://ieeexplore.ieee.org/document/6089575" target="_blank" rel="noopener">Efficient fully simulatable oblivious transfer from the McEliece assumptions</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo Machado David</button><span class="sep">, </span><span class="who">Anderson CA Nascimento</span><span class="sep">, </span><span class="who">Rafael T de Sousa</span></p>
+          </li>
+          <li class="lib-row" id="constant-size-structure-preserving-signatures" data-year="2012" data-tags="signatures" data-venue="ASIACRYPT" data-team="bernardo" data-search="constant-size structure-preserving signatures: generic constructions and simple assumptions asiacrypt masayuki abe melissa chase bernardo david markulf kohlweiss ryo nishimaki miyako ohkubo signatures">
+            <p class="lib-meta"><span class="lib-venue">ASIACRYPT 2012</span><button type="button" class="lib-tag" data-tag="signatures">signatures</button></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2012/285.pdf" target="_blank" rel="noopener">Constant-size structure-preserving signatures: Generic constructions and simple assumptions</a></h3>
+            <p class="lib-who"><span class="who">Masayuki Abe</span><span class="sep">, </span><span class="who">Melissa Chase</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Markulf Kohlweiss</span><span class="sep">, </span><span class="who">Ryo Nishimaki</span><span class="sep">, </span><span class="who">Miyako Ohkubo</span></p>
+          </li>
+          <li class="lib-row" id="improved-blind-automatic-malicious-activity-detection-in-hon" data-year="2012" data-tags="" data-venue="ICOFCS" data-team="bernardo" data-search="improved blind automatic malicious activity detection in honeypot data icofcs jpcl da costa edison pignaton de freitas bernardo machado david am rubio serrano dino amaral rt sousa júnior ">
+            <p class="lib-meta"><span class="lib-venue">ICOFCS 2012</span></p>
+            <h3 class="lib-name"><a href="http://www.icofcs.org/2012/ICoFCS2012_08.pdf" target="_blank" rel="noopener">Improved blind automatic malicious activity detection in honeypot data</a></h3>
+            <p class="lib-who"><span class="who">JPCL da Costa</span><span class="sep">, </span><span class="who">Edison Pignaton de Freitas</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo Machado David</button><span class="sep">, </span><span class="who">AM Rubio Serrano</span><span class="sep">, </span><span class="who">Dino Amaral</span><span class="sep">, </span><span class="who">RT Sousa Júnior</span></p>
+          </li>
+          <li class="lib-row" id="universally-composable-committed-oblivious-transfer-with-a-t" data-year="2012" data-tags="oblivious-transfer universal-composability" data-venue="SBSEG" data-team="bernardo" data-search="universally composable committed oblivious transfer with a trusted initializer sbseg adriana cb pinto bernardo machado david jeroen van de graaf anderson ca nascimento oblivious-transfer universal-composability">
+            <p class="lib-meta"><span class="lib-venue">SBSEG 2012</span><button type="button" class="lib-tag" data-tag="oblivious-transfer">oblivious-transfer</button><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><span class="lib-award">★ Best Paper Award, SBSEG 2012</span></p>
+            <h3 class="lib-name"><a href="https://sol.sbc.org.br/index.php/sbseg/article/download/20541/20368" target="_blank" rel="noopener">Universally Composable Committed Oblivious Transfer With A Trusted Initializer</a></h3>
+            <p class="lib-who"><span class="who">Adriana CB Pinto</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo Machado David</button><span class="sep">, </span><span class="who">Jeroen van de Graaf</span><span class="sep">, </span><span class="who">Anderson CA Nascimento</span></p>
+          </li>
+          <li class="lib-row" id="universally-composable-oblivious-transfer-from-lossy-encrypt" data-year="2012" data-tags="universal-composability oblivious-transfer" data-venue="ICITS" data-team="bernardo" data-search="universally composable oblivious transfer from lossy encryption and the mceliece assumptions icits bernardo machado david anderson ca nascimento jörn müller-quade universal-composability oblivious-transfer">
+            <p class="lib-meta"><span class="lib-venue">ICITS 2012</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="oblivious-transfer">oblivious-transfer</button></p>
+            <h3 class="lib-name"><a href="https://link.springer.com/chapter/10.1007/978-3-642-32284-6_5" target="_blank" rel="noopener">Universally composable oblivious transfer from lossy encryption and the McEliece assumptions</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo Machado David</button><span class="sep">, </span><span class="who">Anderson CA Nascimento</span><span class="sep">, </span><span class="who">Jörn Müller-Quade</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2011">
+        <h2 class="lib-y">2011</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="a-formal-classification-of-internet-banking-attacks-and-vuln" data-year="2011" data-tags="" data-venue="IJCSIT" data-team="bernardo" data-search="a formal classification of internet banking attacks and vulnerabilities ijcsit laerte peotta marcelo holtz bernardo david flavio deus rt de sousa ">
+            <p class="lib-meta"><span class="lib-venue">IJCSIT 2011</span></p>
+            <h3 class="lib-name"><a href="https://airccse.org/journal/jcsit/0211ijcsit13.pdf" target="_blank" rel="noopener">A Formal Classification of Internet Banking Attacks and Vulnerabilities</a></h3>
+            <p class="lib-who"><span class="who">Laerte Peotta</span><span class="sep">, </span><span class="who">Marcelo Holtz</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Flavio Deus</span><span class="sep">, </span><span class="who">RT de Sousa</span></p>
+          </li>
+          <li class="lib-row" id="an-architecture-for-distributed-network-intrusion-detection-" data-year="2011" data-tags="" data-venue="IWT" data-team="bernardo" data-search="an architecture for distributed network intrusion detection based on the map-reduce framework iwt marcelo d holtz bernardo m david laerte peotta rt de sousa jr ">
+            <p class="lib-meta"><span class="lib-venue">IWT 2011</span></p>
+            <h3 class="lib-name"><a href="https://www.researchgate.net/publication/52011678_An_architecture_for_distributed_Network_Intrusion_Detection_Based_on_the_Map-Reduce_Framework" target="_blank" rel="noopener">An architecture for distributed Network Intrusion Detection Based on the Map-Reduce Framework</a></h3>
+            <p class="lib-who"><span class="who">Marcelo D Holtz</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo M David</button><span class="sep">, </span><span class="who">Laerte Peotta</span><span class="sep">, </span><span class="who">RT de Sousa Jr</span></p>
+          </li>
+          <li class="lib-row" id="a-parallel-approach-to-pca-based-malicious-activity-detectio" data-year="2011" data-tags="" data-venue="ABEAT" data-team="bernardo" data-search="a parallel approach to pca based malicious activity detection in distributed honeypot data abeat bernardo machado david joão paulo carvalho lustosa da costa anderson clayton alves nascimento marcelo dias holtz dino macedo amaral rafael timóteo de sousa júnior ">
+            <p class="lib-meta"><span class="lib-venue">ABEAT 2011</span></p>
+            <h3 class="lib-name"><a href="https://web.archive.org/web/20241001225643/http://www.realp.unb.br/jspui/bitstream/10482/10985/1/ARTIGO_ParallelApproachPCA.pdf" target="_blank" rel="noopener">A Parallel Approach to PCA Based Malicious Activity Detection in Distributed Honeypot Data</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo Machado David</button><span class="sep">, </span><span class="who">João Paulo Carvalho Lustosa da Costa</span><span class="sep">, </span><span class="who">Anderson Clayton Alves Nascimento</span><span class="sep">, </span><span class="who">Marcelo Dias Holtz</span><span class="sep">, </span><span class="who">Dino Macedo Amaral</span><span class="sep">, </span><span class="who">Rafael Timóteo de Sousa Júnior</span></p>
+          </li>
+          <li class="lib-row" id="blind-automatic-malicious-activity-detection-in-honeypot-dat" data-year="2011" data-tags="" data-venue="ICOFCS" data-team="bernardo" data-search="blind automatic malicious activity detection in honeypot data icofcs bernardo machado david jpcl da costa anderson ca nascimento dino amaral md holtz rt de sousa jr ">
+            <p class="lib-meta"><span class="lib-venue">ICOFCS 2011</span></p>
+            <h3 class="lib-name"><a href="https://lasp.unb.br/wp-content/uploads/papers/ICoFCS2011-PP16.pdf" target="_blank" rel="noopener">Blind automatic malicious activity detection in honeypot data</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo Machado David</button><span class="sep">, </span><span class="who">JPCL da Costa</span><span class="sep">, </span><span class="who">Anderson CA Nascimento</span><span class="sep">, </span><span class="who">Dino Amaral</span><span class="sep">, </span><span class="who">MD Holtz</span><span class="sep">, </span><span class="who">RT de Sousa Jr</span></p>
+          </li>
+          <li class="lib-row" id="building-scalable-distributed-intrusion-detection-systems-ba" data-year="2011" data-tags="" data-venue="Revista Telecommun" data-team="bernardo" data-search="building scalable distributed intrusion detection systems based on the mapreduce framework revista telecommun marcelo d holtz bernardo david rafael timóteo de sousa júnior ">
+            <p class="lib-meta"><span class="lib-venue">Revista Telecommun 2011</span></p>
+            <h3 class="lib-name"><a href="https://www.academia.edu/download/61520800/Building_Scalable_Distributed_Intrusion_20191215-6958-g7aso0.pdf" target="_blank" rel="noopener">Building Scalable Distributed Intrusion Detection Systems Based on the MapReduce Framework</a></h3>
+            <p class="lib-who"><span class="who">Marcelo D Holtz</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo David</button><span class="sep">, </span><span class="who">Rafael Timóteo de Sousa Júnior</span></p>
+          </li>
+          <li class="lib-row" id="obtaining-efficient-fully-simulatable-oblivious-transfer-fro" data-year="2011" data-tags="oblivious-transfer" data-venue="SBSEG" data-team="bernardo" data-search="obtaining efficient fully simulatable oblivious transfer from general assumptions sbseg bernardo m david anderson ca nascimento rafael tonicelli oblivious-transfer">
+            <p class="lib-meta"><span class="lib-venue">SBSEG 2011</span><button type="button" class="lib-tag" data-tag="oblivious-transfer">oblivious-transfer</button></p>
+            <h3 class="lib-name"><a href="https://sol.sbc.org.br/index.php/sbseg/article/download/20567/20394" target="_blank" rel="noopener">Obtaining Efficient Fully Simulatable Oblivious Transfer from General Assumptions</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo M David</button><span class="sep">, </span><span class="who">Anderson CA Nascimento</span><span class="sep">, </span><span class="who">Rafael Tonicelli</span></p>
+          </li>
+          <li class="lib-row" id="universally-composable-private-proximity-testing" data-year="2011" data-tags="universal-composability privacy" data-venue="PROVSEC" data-team="bernardo" data-search="universally composable private proximity testing provsec rafael tonicelli bernardo machado david vinícius de morais alves universal-composability privacy">
+            <p class="lib-meta"><span class="lib-venue">PROVSEC 2011</span><button type="button" class="lib-tag" data-tag="universal-composability">universal-composability</button><button type="button" class="lib-tag" data-tag="privacy">privacy</button></p>
+            <h3 class="lib-name"><a href="https://link.springer.com/chapter/10.1007/978-3-642-24316-5_16" target="_blank" rel="noopener">Universally composable private proximity testing</a></h3>
+            <p class="lib-who"><span class="who">Rafael Tonicelli</span><span class="sep">, </span><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo Machado David</button><span class="sep">, </span><span class="who">Vinícius de Morais Alves</span></p>
+          </li>
+          <li class="lib-row" id="a-framework-for-secure-single-sign-on" data-year="2011" data-tags="" data-venue="ePrint" data-team="bernardo" data-search="a framework for secure single sign-on eprint bernardo machado david anderson ca nascimento rafael tonicelli ">
+            <p class="lib-meta"><span class="lib-venue">ePrint 2011</span></p>
+            <h3 class="lib-name"><a href="https://eprint.iacr.org/2011/246.pdf" target="_blank" rel="noopener">A framework for secure single sign-on</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo Machado David</button><span class="sep">, </span><span class="who">Anderson CA Nascimento</span><span class="sep">, </span><span class="who">Rafael Tonicelli</span></p>
+          </li>
+        </ol>
+      </section>
+      <section class="wrap lib-year" data-year="2010">
+        <h2 class="lib-y">2010</h2>
+        <ol class="lib-list">
+          <li class="lib-row" id="a-bayesian-trust-model-for-the-mac-layer-in-ieee-802-15-4-ne" data-year="2010" data-tags="" data-venue="ISTT" data-team="bernardo" data-search="a bayesian trust model for the mac layer in ieee 802.15.4 networks istt bernardo machado david rafael timoteo de sousa jr ">
+            <p class="lib-meta"><span class="lib-venue">ISTT 2010</span></p>
+            <h3 class="lib-name"><a href="http://www.inf.ufsc.br/~bosco.sobral/downloads/I2TS%202010%20CD%20Proceedings/www.i2ts.org/papers/full_english/78855_1.pdf" target="_blank" rel="noopener">A Bayesian Trust Model for the MAC Layer in IEEE 802.15.4 Networks</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo Machado David</button><span class="sep">, </span><span class="who">Rafael Timoteo de Sousa Jr</span></p>
+          </li>
+          <li class="lib-row" id="a-context-dependent-trust-model-for-the-mac-layer-in-lr-wpan" data-year="2010" data-tags="" data-venue="IJCSE" data-team="bernardo" data-search="a context-dependent trust model for the mac layer in lr-wpans ijcse bernardo m david beatriz santana laerte peotta marcelo d holtz rafael timóteo de sousa jr ">
+            <p class="lib-meta"><span class="lib-venue">IJCSE 2010</span></p>
+            <h3 class="lib-name"><a href="https://www.researchgate.net/profile/Rafael-De-Sousa-Junior/publication/50235175_A_Context-Dependent_Trust_Model_for_the_MAC_Layer_in_LR-WPANs_Bernardo_M_David_Beatriz_Santana_Laerte_Peotta_Marcelo_D_Holtz/links/549081910cf2d1800d866a6d/A-Context-Dependent-Trust-Model-for-the-MAC-Layer-in-LR-WPANs-Bernardo-M-David-Beatriz-Santana-Laerte-Peotta-Marcelo-D-Holtz.pdf" target="_blank" rel="noopener">A Context-Dependent Trust Model for the MAC Layer in LR-WPANs</a></h3>
+            <p class="lib-who"><button type="button" class="who is-cp is-team" data-person="bernardo">Bernardo M David</button><span class="sep">, </span><span class="who">Beatriz Santana</span><span class="sep">, </span><span class="who">Laerte Peotta</span><span class="sep">, </span><span class="who">Marcelo D Holtz</span><span class="sep">, </span><span class="who">Rafael Timóteo de Sousa Jr</span></p>
+          </li>
+        </ol>
+      </section>
+      <p class="wrap lib-empty" hidden>No paper matches these filters. <button type="button" class="lib-clear lib-clear-all">Clear all</button></p>
+    </main>
+
+
+    <footer class="footer">
+      <div class="foot-glow" aria-hidden="true"><span></span><span></span></div>
+      <div class="footer-panel" data-squircle="44">
+        <div class="footer-top">
+          <div class="footer-main">
+            <p class="footer-brand"><img src="/cp-wordmark-white.svg" alt="Common Prefix" width="160" height="23" /></p>
+            <p class="footer-line cp-motto">Rumpetur paritas cum sequens probatio operis invenietur et ramus maior fiet.</p>
+          </div>
+          <nav class="footer-cols" aria-label="Footer">
+            <div>
+              <h3>Common Prefix</h3>
+              <a href="/team">Team</a>
+              <a href="/blog">Blog</a>
+              <a href="/podcast">Podcast</a>
+              <a href="/careers">Careers</a>
+            </div>
+            <div>
+              <h3>Products</h3>
+              <a href="/coder">Coder</a>
+              <a href="https://www.axelar.network/" target="_blank" rel="noopener">Axelar</a>
+            </div>
+            <div>
+              <h3>Get in touch</h3>
+              <a href="mailto:hello@commonprefix.com">hello@commonprefix.com</a>
+              <a href="https://twitter.com/CommonPrefix">@commonprefix</a>
+              <a href="https://github.com/commonprefix">GitHub</a>
+              <a href="https://chaingrowth.xyz">chaingrowth.xyz</a>
+            </div>
+          </nav>
+        </div>
+        <p class="footer-legal">© 2026 Common Prefix.</p>
+      </div>
+    </footer>
+    <div class="edge-blur" aria-hidden="true"><span></span><span></span><span></span></div>
+  </body>
+</html>
