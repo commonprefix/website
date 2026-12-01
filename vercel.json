@@ -96,11 +96,6 @@
     ],
     "redirects": [
         {
-            "source": "/research(.html)?",
-            "destination": "/",
-            "permanent": false
-        },
-        {
             "source": "/bridges(.html)?",
             "destination": "/blog/building-bridges",
             "permanent": true
