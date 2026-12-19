@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wingsuit · Common Prefix</title>
+    <!-- A film shared by link, not part of the site's navigation. -->
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#f4f1ea" />
+    <link rel="preload" href="/fonts/allo-var-v2.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/seal-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/seal-16.png" />
+    <link rel="apple-touch-icon" href="/icons/seal-180.png" />
+    <meta property="og:title" content="Wingsuit · Common Prefix" />
+    <meta property="og:image" content="https://www.commonprefix.com/wingsuit-poster.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <style>
+      @font-face {
+        font-family: "Allo";
+        src: url("/fonts/allo-var-v2.woff2") format("woff2");
+        font-weight: 100 900;
+        font-display: swap;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; height: 100%; }
+      body {
+        background: #f4f1ea;
+        color: #1b1a18;
+        font-family: "Allo", system-ui, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 28px;
+        padding: 32px 20px;
+      }
+      video {
+        width: min(100%, calc((100vh - 140px) * 16 / 9), 1600px);
+        aspect-ratio: 16 / 9;
+        border-radius: 14px;
+        background: #f4f1ea;
+        box-shadow: 0 24px 60px rgba(27, 26, 24, 0.14), 0 0 0 1px rgba(27, 26, 24, 0.08);
+      }
+      a.mark { display: block; width: 168px; }
+      a.mark img { display: block; width: 100%; }
+    </style>
+  </head>
+  <body>
+    <video src="/wingsuit.mp4" poster="/wingsuit-poster.jpg" controls playsinline preload="metadata"></video>
+    <a class="mark" href="/" aria-label="Common Prefix"><img src="/cp-wordmark.svg" alt="Common Prefix" /></a>
+  </body>
+</html>
